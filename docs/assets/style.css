@@ -28,6 +28,9 @@ nav a:hover,nav a[aria-current]{border-color:var(--red)}
 .item img{aspect-ratio:1;order:2}
 .item h3{font-size:21px}
 .item p{display:none}
+.sec{font-size:28px;border-top:6px solid var(--red);padding-top:16px;margin-top:34px}.sec+.list{border-top:0;padding-top:14px}
+.dist{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:0 20px;padding-block:12px 24px}
+.dist a,.dist span{padding-block:10px;border-bottom:1px solid var(--line);font-weight:600}.dist span{color:var(--soft);font-weight:400}.dist small{color:var(--link);font-size:16px}
 .days{padding-block:30px}.days h2{font-size:24px;margin-bottom:10px}
 .days a,.more{display:inline-block;margin:0 18px 6px 0;padding-block:8px;color:var(--link);font-weight:600}
 article{max-width:760px;margin:auto;padding:28px 18px 40px}

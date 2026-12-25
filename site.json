@@ -13,5 +13,30 @@
     "শিক্ষা ও চাকরি": "education-jobs",
     "প্রযুক্তি": "technology"
   },
-  "base_url": "https://skjasimuddin22-droid.github.io/bongo-patrika/"
+  "base_url": "https://skjasimuddin22-droid.github.io/bongo-patrika/",
+  "districts": {
+    "আলিপুরদুয়ার": "alipurduar",
+    "উত্তর ২৪ পরগনা": "north-24-parganas",
+    "উত্তর দিনাজপুর": "uttar-dinajpur",
+    "কলকাতা": "kolkata",
+    "কালিম্পং": "kalimpong",
+    "কোচবিহার": "cooch-behar",
+    "জলপাইগুড়ি": "jalpaiguri",
+    "ঝাড়গ্রাম": "jhargram",
+    "দক্ষিণ ২৪ পরগনা": "south-24-parganas",
+    "দক্ষিণ দিনাজপুর": "dakshin-dinajpur",
+    "দার্জিলিং": "darjeeling",
+    "নদিয়া": "nadia",
+    "পশ্চিম বর্ধমান": "paschim-bardhaman",
+    "পশ্চিম মেদিনীপুর": "paschim-medinipur",
+    "পুরুলিয়া": "purulia",
+    "পূর্ব বর্ধমান": "purba-bardhaman",
+    "পূর্ব মেদিনীপুর": "purba-medinipur",
+    "বাঁকুড়া": "bankura",
+    "বীরভূম": "birbhum",
+    "মালদহ": "malda",
+    "মুর্শিদাবাদ": "murshidabad",
+    "হাওড়া": "howrah",
+    "হুগলি": "hooghly"
+  }
 }

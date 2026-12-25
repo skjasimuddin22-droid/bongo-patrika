@@ -11,6 +11,8 @@ PREVIEW = "--preview" in sys.argv
 OUT = ROOT / ("preview" if PREVIEW else "docs")
 SITE = json.loads((ROOT / "site.json").read_text("utf-8"))
 CATS = SITE["categories"]
+DIST = SITE["districts"]
+MAIN = 10  # প্রথম পাতার উপরের অংশে এতগুলি খবর, বাকিগুলি "জেলার খবর"-এ
 BASE = f"https://{SITE['domain']}/" if SITE["domain"] else SITE.get("base_url", "")
 MONTHS = "জানুয়ারি ফেব্রুয়ারি মার্চ এপ্রিল মে জুন জুলাই অগস্ট সেপ্টেম্বর অক্টোবর নভেম্বর ডিসেম্বর".split()
 WEEK = "সোমবার মঙ্গলবার বুধবার বৃহস্পতিবার শুক্রবার শনিবার রবিবার".split()
@@ -43,6 +45,9 @@ def load():
             seen.add(key)
             if s["category"] not in CATS:
                 errors.append(f"{key}: অচেনা বিভাগ {s['category']}")
+            for x in s.setdefault("districts", []):
+                if x not in DIST:
+                    errors.append(f"{key}: অচেনা জেলা {x}")
             if not s["sources"] or not all(x["url"].startswith("https://") for x in s["sources"]):
                 errors.append(f"{key}: সোর্স লিংক নেই")
             p = s["photo"]
@@ -60,10 +65,24 @@ def href(s, up=""):
     return f"#{s['id']}" if PREVIEW else f"{up}news/{s['id']}.html"
 
 
+def tag(s):
+    """কার্ডে জেলার নাম, জেলা না থাকলে বিভাগ"""
+    d = s["districts"]
+    return e(d[0] + (" ও অন্যান্য" if len(d) > 1 else "") if d else s["category"])
+
+
+def district_links(up=""):
+    out = ""
+    for name, slug in DIST.items():
+        n = sum(name in s["districts"] for s in ALL)
+        out += f'<a href="{up}district-{slug}.html">{e(name)} <small>{bn(n)}</small></a>' if n else f"<span>{e(name)}</span>"
+    return f'<div class="dist">{out}</div>'
+
+
 def page(path, title, desc, body, up="", image="", current=""):
     links = "" if PREVIEW else "".join(
         f'<a href="{up}{slug}.html"{" aria-current=page" if slug == current else ""}>{e(name)}</a>'
-        for name, slug in CATS.items() if slug in USED)
+        for name, slug in [("জেলা", "districts"), *CATS.items()] if slug in USED or slug == "districts")
     og = f'<meta property="og:image" content="{BASE}assets/photos/{e(image)}">' if image and BASE else ""
     canon = f'<link rel="canonical" href="{BASE}{path}">' if BASE else ""
     mail = SITE["contact_email"]
@@ -86,22 +105,34 @@ def img(s, up="", lazy=True):
     return f'<img src="{up}assets/photos/{e(s["photo"]["file"])}" alt="{e(s["photo"]["alt"])}"{" loading=lazy" if lazy else ""}>'
 
 
+def cards(stories, up=""):
+    return '<div class="list">' + "".join(
+        f'<a class="item" href="{href(s, up)}">{img(s, up)}<div><span class="tag">{tag(s)}</span>'
+        f'<h3>{e(s["title"])}</h3><p>{e(s["summary"])}</p></div></a>' for s in stories) + "</div>"
+
+
+def home(stories, up=""):
+    out = front(stories[:MAIN], up)
+    if stories[MAIN:]:
+        out += f'<div class="wrap"><h2 class="sec">জেলার খবর</h2>{cards(stories[MAIN:], up)}</div>'
+    return out + ("" if PREVIEW else f'<div class="wrap"><h2 class="sec">আপনার জেলা বাছুন</h2>{district_links(up)}</div>')
+
+
 def front(stories, up=""):
     a, rest = stories[0], stories[1:]
-    out = (f'<div class="wrap"><a class="lead" href="{href(a, up)}">{img(a, up, False)}<div><span class="tag">{e(a["category"])}</span>'
+    out = (f'<div class="wrap"><a class="lead" href="{href(a, up)}">{img(a, up, False)}<div><span class="tag">{tag(a)}</span>'
            f'<h2>{e(a["title"])}</h2><p>{e(a["summary"])}</p></div></a>')
     if rest:
-        out += '<div class="list">' + "".join(
-            f'<a class="item" href="{href(s, up)}">{img(s, up)}<div><span class="tag">{e(s["category"])}</span>'
-            f'<h3>{e(s["title"])}</h3><p>{e(s["summary"])}</p></div></a>' for s in rest) + "</div>"
+        out += cards(rest, up)
     return out + "</div>"
 
 
 def article(s, up=""):
     p = s["photo"]
+    places = ", ".join(e(x) if PREVIEW else f'<a href="{up}district-{DIST[x]}.html">{e(x)}</a>' for x in s["districts"]) or e(s["category"])
     lic = f'<a href="{e(p["license_url"])}">{e(p["license"])}</a>' if p.get("license_url") else e(p["license"])
     h = 'h2 class="t"' if PREVIEW else "h1"
-    return (f'<article id="{s["id"]}"><span class="tag">{e(s["category"])}</span><{h}>{e(s["title"])}</{h[:2]}>'
+    return (f'<article id="{s["id"]}"><span class="tag">{places}</span><{h}>{e(s["title"])}</{h[:2]}>'
             f'<p class="sum">{e(s["summary"])}</p><time datetime="{s["date"]}">{bndate(s["date"])}</time>'
             f'<figure>{img(s, up, PREVIEW)}<figcaption>{e(p["caption"])}। ছবি: <a href="{e(p["page"])}">{e(p["author"])}</a>, {lic}</figcaption></figure>'
             f'<div class="body">{"".join(f"<p>{e(x)}</p>" for x in s["body"])}</div>'
@@ -118,21 +149,28 @@ heading = lambda t: f'<div class="wrap"><h1 style="font-size:26px;padding-top:24
 today = days[0]
 if PREVIEW:
     page("index.html", SITE["name"], SITE["tagline"],
-         heading(bndate(today["date"])) + front(today["stories"]) + "".join(map(article, today["stories"])))
+         heading(bndate(today["date"])) + home(today["stories"]) + "".join(map(article, today["stories"])))
     sys.exit(0)
 
 archive = "".join(f'<a href="day/{d["date"]}.html">{bndate(d["date"])}</a>' for d in days[1:15])
 page("index.html", f'{SITE["name"]} | {SITE["tagline"]}', SITE["tagline"],
-     heading(bndate(today["date"])) + front(today["stories"]) +
+     heading(bndate(today["date"])) + home(today["stories"]) +
      (f'<div class="wrap days"><h2>আগের দিনের খবর</h2>{archive}</div>' if archive else ""),
      image=today["stories"][0]["photo"]["file"])
 for d in days:
     page(f'day/{d["date"]}.html', f'{bndate(d["date"])} | {SITE["name"]}', SITE["tagline"],
-         heading(bndate(d["date"])) + front(d["stories"], "../"), "../")
+         heading(bndate(d["date"])) + home(d["stories"], "../"), "../")
 for name, slug in CATS.items():
     group = [s for s in ALL if s["category"] == name][:40]
     if group:
         page(f"{slug}.html", f"{name} | {SITE['name']}", f"{name}: সাম্প্রতিক খবর", heading(name) + front(group), current=slug)
+for name, slug in DIST.items():
+    group = [s for s in ALL if name in s["districts"]][:40]
+    if group:
+        page(f"district-{slug}.html", f"{name} জেলার খবর | {SITE['name']}", f"{name} জেলার সাম্প্রতিক খবর",
+             heading(f"{name} জেলার খবর") + front(group), current="districts")
+page("districts.html", f"জেলার খবর | {SITE['name']}", "পশ্চিমবঙ্গের ২৩টি জেলার খবর",
+     heading("জেলার খবর") + f'<div class="wrap">{district_links()}</div>', current="districts")
 for s in ALL:
     page(f'news/{s["id"]}.html', f'{s["title"]} | {SITE["name"]}', s["summary"], article(s, "../"), "../",
          s["photo"]["file"], CATS[s["category"]])
