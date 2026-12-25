@@ -1,728 +1,925 @@
 {
-  "date": "2026-12-25",
-  "stories": [
+ "date": "2026-12-25",
+ "stories": [
+  {
+   "slug": "chinakuri-mine-rescue",
+   "category": "পশ্চিমবঙ্গ",
+   "districts": [
+    "পশ্চিম বর্ধমান"
+   ],
+   "title": "চিনাকুড়ি খনিতে ফিরল বিদ্যুৎ, জল আর গ্যাসে এখনও থমকে উদ্ধার",
+   "summary": "উদ্ধার হওয়া ৩৬টি দেহই শনাক্ত। আরও প্রায় ২০ জন শ্রমিক ভিতরে আটকে বলে আশঙ্কা।",
+   "body": [
+    "আসানসোলের চিনাকুড়ি ৩ নম্বর খনির ভিতরে বিদ্যুৎ সংযোগ ফেরানো গিয়েছে বলে শুক্রবার সরকারি বুলেটিনে জানানো হয়েছে। এতে উদ্ধারকারীদের কাজ কিছুটা সহজ হবে। তবে জমা জল, গ্যাস আর যন্ত্রের গোলমাল এখনও বড় বাধা।",
+    "বৃহস্পতিবার রাতে জল তোলার পাম্প চালু হলেও তাতে যান্ত্রিক ত্রুটি দেখা দেয়। ডিএনএ পরীক্ষায় শেষ দু’জনের পরিচয় মেলায় উদ্ধার হওয়া ৩৬টি দেহই পরিবারের হাতে তুলে দেওয়া হয়েছে।",
+    "১৩ ডিসেম্বর ভূগর্ভে বিস্ফোরণের পর আগুন লাগে খনিতে। খনির গভীরে আরও ছ’টি দেহ দেখা গিয়েছে। উদ্ধারে রয়েছে ইসিএল, কোল ইন্ডিয়া, সেনা ও এনডিআরএফ।"
+   ],
+   "photo": {
+    "file": "coal-mine.jpg",
+    "alt": "পশ্চিমবঙ্গের একটি খোলামুখ কয়লাখনি",
+    "caption": "পশ্চিমবঙ্গের একটি খোলামুখ কয়লাখনি। প্রতীকী ছবি, চিনাকুড়ির নয়",
+    "author": "Choti hussain",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Coal_mine_in_West_bengal.jpg"
+   },
+   "sources": [
     {
-      "slug": "chinakuri-mine-rescue",
-      "category": "পশ্চিমবঙ্গ",
-      "districts": [
-        "পশ্চিম বর্ধমান"
-      ],
-      "title": "চিনাকুড়ি খনিতে ফিরল বিদ্যুৎ, জল আর গ্যাসে এখনও থমকে উদ্ধার",
-      "summary": "উদ্ধার হওয়া ৩৬টি দেহই শনাক্ত। আরও প্রায় ২০ জন শ্রমিক ভিতরে আটকে বলে আশঙ্কা।",
-      "body": [
-        "আসানসোলের চিনাকুড়ি ৩ নম্বর খনির ভিতরে বিদ্যুৎ সংযোগ ফেরানো গিয়েছে বলে শুক্রবার সরকারি বুলেটিনে জানানো হয়েছে। এতে উদ্ধারকারীদের কাজ কিছুটা সহজ হবে। তবে জমা জল, গ্যাস আর যন্ত্রের গোলমাল এখনও বড় বাধা।",
-        "বৃহস্পতিবার রাতে জল তোলার পাম্প চালু হলেও তাতে যান্ত্রিক ত্রুটি দেখা দেয়। ডিএনএ পরীক্ষায় শেষ দু’জনের পরিচয় মেলায় উদ্ধার হওয়া ৩৬টি দেহই পরিবারের হাতে তুলে দেওয়া হয়েছে।",
-        "১৩ ডিসেম্বর ভূগর্ভে বিস্ফোরণের পর আগুন লাগে খনিতে। খনির গভীরে আরও ছ’টি দেহ দেখা গিয়েছে। উদ্ধারে রয়েছে ইসিএল, কোল ইন্ডিয়া, সেনা ও এনডিআরএফ।"
-      ],
-      "photo": {
-        "file": "coal-mine.jpg",
-        "alt": "পশ্চিমবঙ্গের একটি খোলামুখ কয়লাখনি",
-        "caption": "পশ্চিমবঙ্গের একটি খোলামুখ কয়লাখনি। প্রতীকী ছবি, চিনাকুড়ির নয়",
-        "author": "Choti hussain",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "page": "https://commons.wikimedia.org/wiki/File:Coal_mine_in_West_bengal.jpg"
-      },
-      "sources": [
-        {
-          "name": "UNI",
-          "url": "https://www.uniindia.com/east-india/accident-wb-chinakuri-mine-power-restored/289370"
-        },
-        {
-          "name": "Millennium Post",
-          "url": "https://www.millenniumpost.in/big-stories/mine-rescue-ops-12th-day-34-of-36-bodies-identified-32-handed-over-688270"
-        }
-      ]
+     "name": "UNI",
+     "url": "https://www.uniindia.com/east-india/accident-wb-chinakuri-mine-power-restored/289370"
     },
     {
-      "slug": "kaliganj-school-van-crash",
-      "category": "পশ্চিমবঙ্গ",
-      "districts": [
-        "নদিয়া"
-      ],
-      "title": "কালীগঞ্জের দুর্ঘটনা: নিহতদের পরিবারকে ১২ লক্ষ, পুলিশের গুলিতে মৃত ধৃত ট্রাকচালক",
-      "summary": "পুলিশের দাবি, পিস্তল ছিনিয়ে গুলি চালান ধৃত। পরিবারের অভিযোগ, তাঁকে খুন করা হয়েছে।",
-      "body": [
-        "বুধবার নদিয়ার কালীগঞ্জে জাতীয় সড়কে দুই ট্রাকের মাঝে পড়ে একটি স্কুলগাড়ি। মৃত্যু হয় দুই পড়ুয়া ও গাড়ির চালকের, আহত ১৭ জন পড়ুয়া। নিহতদের পরিবারকে ১২ লক্ষ এবং আহতদের ২ লক্ষ টাকা দেওয়ার কথা জানিয়েছেন মুখ্যমন্ত্রী।",
-        "শুক্রবার ভোরে পুলিশের গুলিতে মারা যান ধৃত এক ট্রাকচালক। পুলিশের দাবি, হাসপাতালে নিয়ে যাওয়ার পথে তিনি কনস্টেবলের পিস্তল কেড়ে গুলি চালালে পাল্টা গুলি চলে। তাঁর মা এই দাবি মানেননি, ছেলেকে মেরে ফেলা হয়েছে বলে অভিযোগ করেছেন।",
-        "রাজ্য জুড়ে পড়ুয়াদের গাড়ি পরীক্ষা করে দেখার নির্দেশ দিয়েছে পরিবহণ দফতর। মুখ্যমন্ত্রীর বক্তব্য, গাড়িটিতে অতিরিক্ত পড়ুয়া তোলা হয়েছিল।"
-      ],
-      "photo": {
-        "file": "aiims-kalyani.jpg",
-        "alt": "কল্যাণী এইমসের সামনের রাস্তা",
-        "caption": "কল্যাণী এইমস চত্বর, এখানে ভর্তি আহত পড়ুয়াদের একাংশ। ফাইল ছবি",
-        "author": "Pinakpani",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "page": "https://commons.wikimedia.org/wiki/File:Kalyani_AIIMS_building,_Kalyani,_Basantapur,_Nadia_02.jpg"
-      },
-      "sources": [
-        {
-          "name": "Millennium Post",
-          "url": "https://www.millenniumpost.in/bengal/cm-announces-aid-for-kaliganj-accident-victims-families-688298"
-        },
-        {
-          "name": "বর্তমান (পুলিশের বক্তব্য)",
-          "url": "https://bartamanpatrika.com/news/rubel-sheikh-dies-in-a-shootout-after-attempting-to-escape-by-snatching-a-police-pistol"
-        },
-        {
-          "name": "বর্তমান (পরিবারের বক্তব্য)",
-          "url": "https://bartamanpatrika.com/news/our-son-was-murdered-in-cold-blood-alleges-firoza-bibi-mother-of-truck-driver-rubel"
-        },
-        {
-          "name": "India Hood",
-          "url": "https://indiahood.in/news/top-10/top-10-bangla-news-in-west-bengal-and-india-25-december-2026-sm-25-12/456411/"
-        }
-      ]
-    },
-    {
-      "slug": "atal-krishak-samman-nidhi",
-      "category": "পশ্চিমবঙ্গ",
-      "title": "কাটোয়ায় চালু অটল কৃষক সম্মান নিধি, টাকা পাবেন ৩৩ লক্ষের বেশি কৃষক",
-      "summary": "রাজ্যের নতুন কৃষক সহায়তা প্রকল্পে মোট ১,৬১০ কোটি টাকা সরাসরি ব্যাঙ্ক অ্যাকাউন্টে পাঠানোর কথা জানিয়েছেন মুখ্যমন্ত্রী।",
-      "body": [
-        "শুক্রবার পূর্ব বর্ধমানের কাটোয়ায় এক অনুষ্ঠানে ‘অটল কৃষক সম্মান নিধি’ প্রকল্পের সূচনা করলেন মুখ্যমন্ত্রী শুভেন্দু অধিকারী। প্রাক্তন প্রধানমন্ত্রী অটলবিহারী বাজপেয়ীর জন্মদিনে শুরু হল এই প্রকল্প।",
-        "কার জমি কতটা, তার উপর নির্ভর করছে টাকার অঙ্ক। প্রথম কিস্তিতে ৪০ শতকের বেশি জমির মালিক পাবেন ৬,০০০ টাকা। তার কম জমি থাকলে মিলবে ৪,০০০ টাকা।",
-        "কেন্দ্রের পিএম-কিসান ও রাজ্যের এই প্রকল্প মিলিয়ে উপভোক্তার সংখ্যা প্রায় ৪৭ লক্ষ বলে সরকারের দাবি।"
-      ],
-      "photo": {
-        "file": "bardhaman-paddy.jpg",
-        "alt": "পূর্ব বর্ধমানের সবুজ ধানখেত",
-        "caption": "পূর্ব বর্ধমানের ধানখেত। ফাইল ছবি",
-        "author": "Sohom data",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "page": "https://commons.wikimedia.org/wiki/File:Paddy_fields_in_Purba_Bardhaman.jpg"
-      },
-      "sources": [
-        {
-          "name": "Deccan Herald / PTI",
-          "url": "https://www.deccanherald.com/india/west-bengal/bengal-cm-adhikari-launches-scheme-for-financial-aid-to-farmers-rs-1610-crore-to-be-transferred-to-33-lakh-4267356"
-        },
-        {
-          "name": "Punjab Kesari / IANS",
-          "url": "https://english.punjabkesari.com/india/atal-krishak-samman-nidhi-scheme-launched-in-bengal-to-benefit-33-lakh-farmers"
-        }
-      ],
-      "districts": [
-        "পূর্ব বর্ধমান"
-      ]
-    },
-    {
-      "slug": "small-churches-christmas-curtailed",
-      "category": "পশ্চিমবঙ্গ",
-      "districts": [
-        "হুগলি",
-        "পশ্চিম মেদিনীপুর",
-        "হাওড়া"
-      ],
-      "title": "হুমকির অভিযোগ, বড়দিনের অনুষ্ঠান ছাঁটল কয়েকটি জেলার ছোট গির্জা",
-      "summary": "ধনিয়াখালিতে প্রার্থনার সময় গির্জায় ঢুকে পড়েন বিক্ষোভকারীরা, পুলিশ তাঁদের সরায়।",
-      "body": [
-        "হামলা ও হুমকির আশঙ্কায় রাজ্যের কয়েকটি ছোট গির্জা বড়দিনের অনুষ্ঠান কাটছাঁট বা বাতিল করেছে। ন্যাশনাল ক্রিশ্চান কাউন্সিলের দাবি, হুগলি, হাওড়া, পূর্ব বর্ধমান ও দুই মেদিনীপুর থেকে হুমকির খবর এসেছে। তারা একটি কন্ট্রোল রুমও খুলেছে।",
-        "বৃহস্পতিবার হুগলির ধনিয়াখালির একটি গির্জায় শতাধিক মানুষের প্রার্থনার মধ্যে একদল লোক ঢুকে অনুষ্ঠান বন্ধের দাবি তোলেন। পুলিশ এসে তাঁদের বার করে দেয়। পশ্চিম মেদিনীপুরেও একটি অনুষ্ঠানে বাধা দেওয়ার অভিযোগ উঠেছে।",
-        "হুগলির আর একটি ঘটনায় বজরং দলের দিকে আঙুল উঠলেও সংগঠনটি তা অস্বীকার করেছে। বড়দিনের আগের দিন খ্রিস্টান ধর্মগুরুদের সঙ্গে বৈঠক করেন মুখ্যমন্ত্রী শুভেন্দু অধিকারী।"
-      ],
-      "photo": {
-        "file": "bandel-church.jpg",
-        "alt": "হুগলির ব্যান্ডেল গির্জার ঘড়িঘর",
-        "caption": "ব্যান্ডেল গির্জা। প্রতীকী ছবি, খবরের ঘটনার সঙ্গে যুক্ত নয়",
-        "author": "Pinakpani",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "page": "https://commons.wikimedia.org/wiki/File:Bandel_Roman_Catholic_church_04.jpg"
-      },
-      "sources": [
-        {
-          "name": "National Herald",
-          "url": "https://www.nationalheraldindia.com/national/christmas-2026-church-disruptions-bengal-indore-hanuman-santa"
-        },
-        {
-          "name": "WION",
-          "url": "https://www.wionews.com/india-news/west-bengal-churches-cancel-christmas-events-attacks-threats-1798193089609"
-        },
-        {
-          "name": "Scroll",
-          "url": "https://scroll.in/latest/1097986/bengal-christian-groups-allege-attacks-on-churches-and-christmas-gatherings"
-        }
-      ]
-    },
-    {
-      "slug": "four-new-medical-colleges",
-      "category": "পশ্চিমবঙ্গ",
-      "title": "রাজ্যে আরও চার মেডিক্যাল কলেজ, সায় মন্ত্রিসভার",
-      "summary": "কালিম্পং, আলিপুরদুয়ার, আসানসোল ও সিউড়িতে সরকারি-বেসরকারি যৌথ উদ্যোগে কলেজগুলি হবে।",
-      "body": [
-        "বৃহস্পতিবারের বৈঠকে চারটি নতুন মেডিক্যাল কলেজ গড়ার প্রস্তাবে অনুমোদন দিয়েছে রাজ্য মন্ত্রিসভা। প্রতিটিতে থাকবে ১৫০টি এমবিবিএস আসন, অর্থাৎ মোট ৬০০। কলেজগুলি যুক্ত থাকবে সংশ্লিষ্ট জেলা হাসপাতালের সঙ্গে।",
-        "একই বৈঠকে বিদ্যুৎ পরিকাঠামোর আধুনিকীকরণে ৫,১৫৬ কোটি টাকার প্রকল্পও ছাড়পত্র পেয়েছে। তার ৭০ শতাংশ টাকা দেবে দুই আন্তর্জাতিক ব্যাঙ্ক, বাকিটা রাজ্য।",
-        "সুন্দরবন, হাওড়া ও দুই ২৪ পরগনায় বাঁধ আর স্লুইস গেটের কাজের জন্য বরাদ্দ হয়েছে ৮.৫২ কোটি টাকা।"
-      ],
-      "photo": {
-        "file": "kolkata-medical-college.jpg",
-        "alt": "কলকাতা মেডিক্যাল কলেজের থামওয়ালা মূল ভবন",
-        "caption": "কলকাতা মেডিক্যাল কলেজ। ফাইল ছবি, ২০০৫",
-        "author": "Dwaipayanc",
-        "license": "পাবলিক ডোমেন",
-        "license_url": "",
-        "page": "https://commons.wikimedia.org/wiki/File:Mchbuilding.JPG"
-      },
-      "sources": [
-        {
-          "name": "Millennium Post",
-          "url": "https://www.millenniumpost.in/bengal/bengal-cabinet-clears-four-new-medical-colleges-in-ppp-model-688254"
-        },
-        {
-          "name": "The Statesman",
-          "url": "https://www.thestatesman.com/cities/kolkata/four-medical-colleges-housing-aid-to-refugees-bengal-cabinet-gives-go-ahead-1503678356.html"
-        }
-      ],
-      "districts": [
-        "কালিম্পং",
-        "আলিপুরদুয়ার",
-        "পশ্চিম বর্ধমান",
-        "বীরভূম"
-      ]
-    },
-    {
-      "slug": "north-india-fog-snow",
-      "category": "ভারত",
-      "title": "কুয়াশা আর তুষারপাতে উত্তর ভারতে বিপর্যস্ত উড়ান ও ট্রেন",
-      "summary": "শ্রীনগর বিমানবন্দরে উড়ান বন্ধ, দিল্লিতে দেরি শতাধিক বিমানের।",
-      "body": [
-        "বড়দিনের সকালে ঘন কুয়াশায় ঢাকা ছিল দিল্লি। এই নিয়ে টানা তিন দিন ব্যাহত হল রাজধানীর বিমান চলাচল। শুক্রবার সকালে দিল্লিমুখী ৪২টি ট্রেনও দেরিতে চলেছে।",
-        "রানওয়েতে বরফ জমায় শ্রীনগরে সব উড়ান বাতিল হয়। জম্মু-কাশ্মীর ও হিমাচলে ভারী বৃষ্টি ও তুষারপাতের পূর্বাভাস দিয়েছে আবহাওয়া দফতর।",
-        "২৮ থেকে ৩০ ডিসেম্বর দিল্লি, হরিয়ানা, চণ্ডীগড় ও পঞ্জাবে খুব ঘন কুয়াশা হতে পারে। ওই দিকে যাওয়ার পরিকল্পনা থাকলে বেরোনোর আগে উড়ান বা ট্রেনের সময় দেখে নিন।"
-      ],
-      "photo": {
-        "file": "new-delhi-station-fog.jpg",
-        "alt": "কুয়াশায় ঢাকা নয়াদিল্লি স্টেশনের প্রবেশপথ",
-        "caption": "নয়াদিল্লি স্টেশনের সামনে। ফাইল ছবি, ৩১ ডিসেম্বর ২০১৭",
-        "author": "Sumita Roy Dutta",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "page": "https://commons.wikimedia.org/wiki/File:Low_visibility_due_to_Smog_at_New_Delhi_Railway_station_31st_Dec_2017_after_9AM_DSCN8829_1.jpg"
-      },
-      "sources": [
-        {
-          "name": "DeshGujarat",
-          "url": "https://deshgujarat.com/2026/12/25/fog-snow-disrupt-flights-across-north-india/"
-        },
-        {
-          "name": "Daily Jagran",
-          "url": "https://www.thedailyjagran.com/india/news/weather-today-december-25-imd-warns-of-rain-snow-and-dense-fog-across-north-india-flights-cancelled-delayed-delhi-igi-airport-latest-updates-10341243"
-        }
-      ]
-    },
-    {
-      "slug": "india-sri-lanka-t20-series",
-      "category": "খেলা",
-      "title": "ঈশানের ৮২, এক ম্যাচ বাকি থাকতেই টি-২০ সিরিজ ভারতের",
-      "summary": "কটকে শ্রীলঙ্কাকে ৩০ রানে হারিয়ে ২-০ ব্যবধানে এগিয়ে গেল ভারত।",
-      "body": [
-        "বৃহস্পতিবার বারাবাটি স্টেডিয়ামে প্রথমে ব্যাট করে ভারত তোলে ৮ উইকেটে ১৯১। পিঠের ব্যথা নিয়েই ৫৪ বলে ৮২ করেন ঈশান কিশান।",
-        "রান তাড়া করতে নেমে শ্রীলঙ্কা থামে ৭ উইকেটে ১৬১ রানে। দুই উইকেট নেন অর্শদীপ সিংহ। ম্যাচের সেরা ঈশান।",
-        "২০২৬ সালে আন্তর্জাতিক টি-২০-তে ঈশানের রান দাঁড়াল ১,৩৪৩। আইসিসি-র পূর্ণ সদস্য দেশের কোনও ব্যাটার এক বছরে এত রান করেননি।"
-      ],
-      "photo": {
-        "file": "barabati-stadium.jpg",
-        "alt": "দর্শকে ভরা কটকের বারাবাটি স্টেডিয়াম",
-        "caption": "কটকের বারাবাটি স্টেডিয়াম। ফাইল ছবি, ২০১২",
-        "author": "Kamalakanta777",
-        "license": "CC BY-SA 3.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-        "page": "https://commons.wikimedia.org/wiki/File:Barabati_stadium_ipl_Match.JPG"
-      },
-      "sources": [
-        {
-          "name": "ESPNcricinfo",
-          "url": "https://www.cricinfo.com/series/sri-lanka-in-india-2026-27-1529220/india-vs-sri-lanka-2nd-t20i-1529239/match-report"
-        },
-        {
-          "name": "Deccan Herald",
-          "url": "https://www.deccanherald.com/sports/cricket/kishans-fiery-82-seals-t20i-series-for-india-against-sri-lanka-4266941"
-        }
-      ]
-    },
-    {
-      "slug": "park-street-christmas-security",
-      "category": "কলকাতা",
-      "title": "বড়দিনের পার্ক স্ট্রিটে ১,৪০০ পুলিশ, নজর রাখছে ১১টি ওয়াচটাওয়ার",
-      "summary": "ভিড় ৮০ হাজার ছাড়ালে গাড়ি থামিয়ে রাস্তা শুধু পথচারীদের জন্য খুলে দেওয়া হতে পারে।",
-      "body": [
-        "বড়দিনের ভিড় সামলাতে পার্ক স্ট্রিট ও আশপাশের এলাকাকে ন’টি ভাগে ভাগ করেছে কলকাতা পুলিশ। সাদা পোশাকের পুলিশও রয়েছে ভিড়ের মধ্যে।",
-        "যান নিয়ন্ত্রণ শুরু হয়েছে ২৪ ডিসেম্বর থেকেই। এলাকায় সিসিটিভি নজরদারির পাশাপাশি তৈরি রাখা হয়েছে চিকিৎসক দল ও অ্যাম্বুল্যান্স।",
-        "অতিরিক্ত ভিড় এড়াতে বড়দিন ও বর্ষশেষের দিন অ্যালেন পার্ক বন্ধ থাকছে।"
-      ],
-      "photo": {
-        "file": "park-street-lights.jpg",
-        "alt": "পার্ক স্ট্রিটে বড়দিনের নীল-সাদা আলোর সাজ",
-        "caption": "পার্ক স্ট্রিটে বড়দিনের আলো। ফাইল ছবি",
-        "author": "Dibyendutwipzbiswas",
-        "license": "CC BY 4.0",
-        "license_url": "https://creativecommons.org/licenses/by/4.0",
-        "page": "https://commons.wikimedia.org/wiki/File:Christmas_decorations_and_lightings_at_Park_Street,_Kolkata.jpg"
-      },
-      "sources": [
-        {
-          "name": "NewsBytes",
-          "url": "https://www.newsbytesapp.com/news/india/kolkata-police-tighten-security-for-christmas-crowds-on-park-street/tldr"
-        }
-      ],
-      "districts": [
-        "কলকাতা"
-      ]
-    },
-    {
-      "slug": "kolkata-weather-christmas",
-      "category": "কলকাতা",
-      "title": "বড়দিনে জাঁকিয়ে শীত নেই কলকাতায়, ভোরে-রাতে থাকবে শিরশিরানি",
-      "summary": "আপাতত শহরের সর্বনিম্ন তাপমাত্রা ১২ ডিগ্রির নীচে নামার সম্ভাবনা কম।",
-      "body": [
-        "পূর্বাভাস বলছে, ২৫ ডিসেম্বর কলকাতার সর্বোচ্চ তাপমাত্রা ২৫ আর সর্বনিম্ন ১৫ ডিগ্রি সেলসিয়াসের আশপাশে থাকবে। দক্ষিণবঙ্গে আগামী কয়েক দিন আবহাওয়া শুকনো।",
-        "তুলনায় বেশি ঠান্ডা থাকবে বীরভূম, বাঁকুড়া, পুরুলিয়া, ঝাড়গ্রামের মতো পশ্চিমের জেলায়। মুর্শিদাবাদ ও পূর্ব বর্ধমানের কিছু অংশে সকালে কুয়াশা হতে পারে।",
-        "উত্তরবঙ্গের পাহাড়ে ঠান্ডা বজায় থাকবে। দার্জিলিঙের দু’-এক জায়গায় হালকা থেকে মাঝারি বৃষ্টিও হতে পারে।"
-      ],
-      "photo": {
-        "file": "victoria-memorial-fog.jpg",
-        "alt": "কুয়াশার সকালে ভিক্টোরিয়া মেমোরিয়াল",
-        "caption": "কুয়াশার সকালে ভিক্টোরিয়া। ফাইল ছবি, ২০১৪",
-        "author": "Sidvig",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "page": "https://commons.wikimedia.org/wiki/File:Foggy_Victoria_Memorial.jpg"
-      },
-      "sources": [
-        {
-          "name": "Millennium Post",
-          "url": "https://www.millenniumpost.in/bengal/city-set-for-a-warmer-christmas-as-winter-chill-takes-a-backseat-688100"
-        }
-      ],
-      "districts": [
-        "কলকাতা"
-      ]
-    },
-    {
-      "slug": "sealdah-special-trains",
-      "category": "পশ্চিমবঙ্গ",
-      "title": "২৯ ডিসেম্বর ব্রিগেডে গীতাপাঠ, শিয়ালদহ রুটে চার জোড়া বিশেষ ট্রেন",
-      "summary": "লালগোলা, বনগাঁ, লক্ষ্মীকান্তপুর ও হাসনাবাদ থেকে চলবে বাড়তি ইএমইউ।",
-      "body": [
-        "মঙ্গলবার ব্রিগেড প্যারেড গ্রাউন্ডের অনুষ্ঠানের জন্য বাড়তি ট্রেনের কথা জানিয়েছে পূর্ব রেল। সব ক’টিই পথের প্রতিটি স্টেশনে থামবে।",
-        "শিয়ালদহের দিকে ট্রেন ছাড়বে লালগোলা থেকে রাত ২টোয়, হাসনাবাদ থেকে সকাল ৬টায়, লক্ষ্মীকান্তপুর থেকে ৬টা ১০-এ এবং বনগাঁ থেকে ৬টা ২৫-এ।",
-        "শিয়ালদহ থেকে ফেরার ট্রেন বিকেল ৫টায় লালগোলা, ৫টা ২৫-এ লক্ষ্মীকান্তপুর, ৫টা ৩২-এ হাসনাবাদ এবং ৫টা ৪৭-এ বনগাঁর উদ্দেশে।"
-      ],
-      "photo": {
-        "file": "sealdah-station.jpg",
-        "alt": "উপর থেকে শিয়ালদহ স্টেশন",
-        "caption": "শিয়ালদহ স্টেশন। ফাইল ছবি, ২০১৯",
-        "author": "Rikreloaded",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "page": "https://commons.wikimedia.org/wiki/File:Kolkata-sealdah-station.jpg"
-      },
-      "sources": [
-        {
-          "name": "India Hood",
-          "url": "https://indiahood.in/news/west-bengal/sealdah-special-trains-gita-path-brigade-2026-swm-25-12/456275/"
-        }
-      ]
-    },
-    {
-      "slug": "poush-mela-special-train",
-      "category": "পশ্চিমবঙ্গ",
-      "districts": [
-        "বীরভূম"
-      ],
-      "title": "পৌষমেলার ভিড় সামলাতে হাওড়া-বোলপুর বিশেষ ট্রেন, চলবে রবিবার পর্যন্ত",
-      "summary": "হাওড়া থেকে ছাড়বে বেলা ১১টা ১০-এ, ফেরার ট্রেন রাত ৮টা ২৫-এ।",
-      "body": [
-        "শান্তিনিকেতনের পৌষমেলার যাত্রীদের জন্য ২৫, ২৬ ও ২৭ ডিসেম্বর বাড়তি ট্রেন চালাচ্ছে পূর্ব রেল। হাওড়া থেকে বেলা ১১টা ১০-এ ছেড়ে ট্রেনটি বোলপুর পৌঁছবে দুপুর ২টোয়।",
-        "বোলপুর থেকে রাত ৮টা ২৫-এ ছেড়ে হাওড়ায় ফিরবে রাত সাড়ে ১১টায়। পথে থামবে ব্যান্ডেল, বর্ধমান ও গুসকরায়। সব কামরাই সাধারণ দ্বিতীয় শ্রেণির।",
-        "মেলা চলবে ২৮ ডিসেম্বর পর্যন্ত। বসেছে প্রায় ১,৬০০ স্টল। নিরাপত্তায় রয়েছে ৩৫০টি সিসি ক্যামেরা ও ১০টি ওয়াচটাওয়ার।"
-      ],
-      "photo": {
-        "file": "poush-mela.jpg",
-        "alt": "শান্তিনিকেতনের পৌষমেলায় দোকানের সারি",
-        "caption": "শান্তিনিকেতনের পৌষমেলা। ফাইল ছবি",
-        "author": "Shayaksen.ed",
-        "license": "CC BY 3.0",
-        "license_url": "https://creativecommons.org/licenses/by/3.0",
-        "page": "https://commons.wikimedia.org/wiki/File:Poush_Mela_Bazaar.JPG"
-      },
-      "sources": [
-        {
-          "name": "সংবাদ প্রতিদিন",
-          "url": "https://m.sangbadpratidin.in/article/bengal/special-trains-to-run-from-howrah-for-3-days-on-the-occasion-of-santiniketans-poush-mela/pid/1488812"
-        },
-        {
-          "name": "বর্তমান",
-          "url": "https://bartamanpatrika.com/news/eastern-railway-announces-two-special-trains-for-poush-mela"
-        }
-      ]
-    },
-    {
-      "slug": "digha-christmas-crowd",
-      "category": "পশ্চিমবঙ্গ",
-      "districts": [
-        "পূর্ব মেদিনীপুর"
-      ],
-      "title": "বড়দিনে দিঘায় প্রায় ৫০ হাজার পর্যটক, আকাশ থেকে নজর ড্রোনের",
-      "summary": "সমুদ্রে নামার সময় সতর্ক থাকতে বলেছে প্রশাসন, সমস্যায় পড়লে ফোন করা যাবে জেলাশাসককেও।",
-      "body": [
-        "ছুটির দিনে সৈকতে স্নান আর ঝাউবনে পিকনিক, শুক্রবার দুই-ই জমেছিল দিঘায়। এ দিন প্রায় ৫০ হাজার মানুষ এসেছেন বলে খবর।",
-        "বর্ষশেষ পর্যন্ত ভিড় থাকবে ধরে নিয়ে দিঘা, মন্দারমণি ও তাজপুরে ড্রোন, সাদা পোশাকের পুলিশ ও নুলিয়া রাখা হয়েছে। কিছু রাস্তা একমুখী।",
-        "গভীর জলে না যাওয়ার অনুরোধ করেছেন জেলাশাসক নিরঞ্জন কুমার। অসুবিধায় পড়লে পর্যটকেরা তাঁকে ৯৪৩৪০-০০৭০০ নম্বরে ফোন বা হোয়াটসঅ্যাপ করতে পারেন।"
-      ],
-      "photo": {
-        "file": "digha-beach.jpg",
-        "alt": "নিউ দিঘার সমুদ্রতট ও বাঁধানো পথ",
-        "caption": "নিউ দিঘার সমুদ্রতট। ফাইল ছবি",
-        "author": "Pinakpani",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "page": "https://commons.wikimedia.org/wiki/File:New_Digha_Sea_beach_in_Digha_01.jpg"
-      },
-      "sources": [
-        {
-          "name": "আজকাল",
-          "url": "https://www.aajkaal.in/west-bengal/christmas-holiday-rush-in-digha-packed-beaches-and-picnic-vibes-as-tourists-flock-to-bengal-favourite-sea-resort-525359"
-        },
-        {
-          "name": "বর্তমান",
-          "url": "https://bartamanpatrika.com/news/digha-decked-up-for-christmas-and-new-year-thronged-by-tourists"
-        }
-      ]
-    },
-    {
-      "slug": "murshidabad-tanga-online",
-      "category": "পশ্চিমবঙ্গ",
-      "districts": [
-        "মুর্শিদাবাদ"
-      ],
-      "title": "মুর্শিদাবাদে টাঙ্গা এবার অনলাইনে, বড়দিনে বন্ধ হাজারদুয়ারি",
-      "summary": "শনি ও রবিবার পর্যটকের ঢল নামবে বলে আশা হোটেল মালিকদের।",
-      "body": [
-        "নবাবের শহরে ঘোড়ার গাড়ি ভাড়া করতে আর রাস্তায় দাঁড়িয়ে দরাদরি করতে হবে না। শুক্রবার থেকে একটি বেসরকারি সংস্থার মাধ্যমে অনলাইনে টাঙ্গা বুক করা যাচ্ছে।",
-        "শুক্রবার বলে বড়দিনে বন্ধ ছিল হাজারদুয়ারি প্রাসাদ মিউজিয়াম। একই কারণে বন্ধ থাকবে ১ জানুয়ারিও। কাটরা মসজিদ, ইমামবাড়া, কাঠগোলা বাগান, মোতিঝিলের মতো জায়গা খোলা।",
-        "হোটেলে জানুয়ারির প্রথম সপ্তাহ পর্যন্ত ঘর ভর্তি বলে জানিয়েছেন এক মালিক। তবে বড়দিন আর নববর্ষে বাড়তি আয় হাতছাড়া হবে বলে আক্ষেপ টাঙ্গাচালকদের।"
-      ],
-      "photo": {
-        "file": "hazarduari.jpg",
-        "alt": "কামানের পাশ থেকে হাজারদুয়ারি প্রাসাদ",
-        "caption": "হাজারদুয়ারি প্রাসাদ, মুর্শিদাবাদ। ফাইল ছবি",
-        "author": "Keates 09",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "page": "https://commons.wikimedia.org/wiki/File:Hazarduari_-_Murshidabad_-_West_Bengal.jpg"
-      },
-      "sources": [
-        {
-          "name": "বর্তমান",
-          "url": "https://bartamanpatrika.com/news/three-day-consecutive-holiday-murshidabad-hotel-owners-anticipate-an-influx-of-tourists"
-        },
-        {
-          "name": "বর্তমান",
-          "url": "https://bartamanpatrika.com/news/hazarduari-museum-will-be-closed-on-december-25-and-january-1"
-        }
-      ]
-    },
-    {
-      "slug": "gazole-highway-accident",
-      "category": "পশ্চিমবঙ্গ",
-      "districts": [
-        "মালদহ"
-      ],
-      "title": "ডুয়ার্স যাওয়ার পথে গাজোলে গাড়ি দুর্ঘটনা, মৃত্যু দুই যুবকের",
-      "summary": "১২ নম্বর জাতীয় সড়কে ভারী গাড়ির পিছনে ধাক্কা। আশঙ্কাজনক আর এক জন।",
-      "body": [
-        "শুক্রবার ভোরে মালদহের গাজোলে ঘাকশোল এলাকায় জাতীয় সড়কে একটি ছোট গাড়ি সামনের ভারী গাড়ির পিছনে ধাক্কা মারে। প্রাণ হারান দু’জন, আহত দু’জনের এক জনের অবস্থা সঙ্কটজনক।",
-        "চার জন উত্তর ২৪ পরগনার নিউ ব্যারাকপুর থেকে বৃহস্পতিবার রাতে রওনা হয়েছিলেন। গন্তব্য ছিল ডুয়ার্সের লাটাগুড়ি।",
-        "দীর্ঘ পথ চালানোর ক্লান্তিতে চালকের ঘুম এসে গিয়েছিল বলে পুলিশের প্রাথমিক অনুমান। তদন্ত শুরু হয়েছে।"
-      ],
-      "photo": {
-        "file": "nh49-kharagpur.jpg",
-        "alt": "জাতীয় সড়কে চলছে গাড়ি",
-        "caption": "৪৯ নম্বর জাতীয় সড়ক, খড়্গপুর। প্রতীকী ছবি",
-        "author": "Pinakpani",
-        "license": "CC BY 4.0",
-        "license_url": "https://creativecommons.org/licenses/by/4.0",
-        "page": "https://commons.wikimedia.org/wiki/File:National_Highway_49_in_Kharagpur,_West_Bengal_12.jpg"
-      },
-      "sources": [
-        {
-          "name": "উত্তরবঙ্গ সংবাদ",
-          "url": "https://uttarbangasambad.com/gazole-nh-12-accident-dooars-trip-two-dead-new-barrackpore/"
-        },
-        {
-          "name": "সংবাদ প্রতিদিন",
-          "url": "https://www.sangbadpratidin.in/bengal/2-friends-die-in-road-accident-in-maldah/pid/1490387/"
-        }
-      ]
-    },
-    {
-      "slug": "siliguri-orange-festival",
-      "category": "পশ্চিমবঙ্গ",
-      "districts": [
-        "দার্জিলিং"
-      ],
-      "title": "শনিবার থেকে শিলিগুড়িতে কমলালেবু উৎসব, মিলবে চারাগাছও",
-      "summary": "কাওয়াখালির শিল্পী হাটে দু’দিনের আয়োজন করেছে রাজ্যের ক্ষুদ্রশিল্প দফতর।",
-      "body": [
-        "পাহাড়ের কমলালেবুর কদর ফেরাতে ২৬ ও ২৭ ডিসেম্বর শিলিগুড়ির পশ্চিমবঙ্গ শিল্পী হাটে বসছে উৎসব। প্রায় ১০টি স্টলে থাকবে দার্জিলিং, কালিম্পং, মিরিক, টোটোপাড়া ও ভুটানের লেবু।",
-        "কমলালেবুর রস, জ্যাম, আচার, কেক, মিষ্টির সঙ্গে কেনা যাবে গাছের চারাও। নিজের বাগানের লেবু নিয়ে প্রতিযোগিতায় নামতে পারবেন চাষিরা।"
-      ],
-      "photo": {
-        "file": "darjeeling-orange.jpg",
-        "alt": "গাছে ঝুলছে পাকা কমলালেবু",
-        "caption": "সিটংয়ের কমলালেবু বাগান, দার্জিলিং। ফাইল ছবি",
-        "author": "Auli Raha (অলি রাহা)",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "page": "https://commons.wikimedia.org/wiki/File:Orange_Garden_in_Sittong,_Darjeeling.jpg"
-      },
-      "sources": [
-        {
-          "name": "Millennium Post",
-          "url": "https://www.millenniumpost.in/bengal/siliguri-to-host-orange-festival-showcasing-darjeelings-citrus-heritage-687096"
-        }
-      ]
-    },
-    {
-      "slug": "malbazar-railway-notice",
-      "category": "পশ্চিমবঙ্গ",
-      "districts": [
-        "জলপাইগুড়ি"
-      ],
-      "title": "রেলের নোটিশে উদ্বেগ মালবাজারে, কথা বলার আশ্বাস সাংসদের",
-      "summary": "জাতীয় সড়ক চওড়া করার মাপজোক শুরু হওয়ায় চিন্তায় ব্যবসায়ীরাও।",
-      "body": [
-        "রেলের জমিতে বহু দিন ধরে থাকা পরিবারগুলি সম্প্রতি নোটিশ পেয়েছে বলে জানিয়েছেন মালবাজারের বাসিন্দারা। উচ্ছেদের ভয় পাচ্ছেন তাঁরা। ১৭ নম্বর জাতীয় সড়ক চওড়া করার জন্য মাপজোক শুরু হওয়ায় দোকান হারানোর আশঙ্কা ব্যবসায়ীদের।",
-        "শুক্রবার তাঁদের সঙ্গে দেখা করেন জলপাইগুড়ির সাংসদ জয়ন্তকুমার রায়। রেল ও সড়ক কর্তৃপক্ষের সঙ্গে আলোচনা করবেন বলে জানিয়েছেন তিনি। এ নিয়ে রেল বা সড়ক কর্তৃপক্ষের বক্তব্য জানা যায়নি।"
-      ],
-      "photo": {
-        "file": "dooars-tea-garden.jpg",
-        "alt": "চা বাগানের ধারের দৃশ্য",
-        "caption": "চা বাগান। প্রতীকী ছবি",
-        "author": "শরদিন্দু ভট্টাচার্য্য",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "page": "https://commons.wikimedia.org/wiki/File:%E0%A6%9A%E0%A6%BE_%E0%A6%AC%E0%A6%BE%E0%A6%97%E0%A6%BE%E0%A6%A8%E0%A7%87%E0%A6%B0_%E0%A6%A6%E0%A7%83%E0%A6%B6%E0%A7%8D%E0%A6%AF_%E0%A7%AF.jpg"
-      },
-      "sources": [
-        {
-          "name": "উত্তরবঙ্গ সংবাদ",
-          "url": "https://uttarbangasambad.com/malbazar-mp-jayanta-roy-assures-residents-railway-eviction-notice/"
-        }
-      ]
-    },
-    {
-      "slug": "rajabhatkhawa-virtual-safari",
-      "category": "পশ্চিমবঙ্গ",
-      "districts": [
-        "আলিপুরদুয়ার"
-      ],
-      "title": "প্রেক্ষাগৃহে বসেই জঙ্গল সাফারি, রাজাভাতখাওয়ায় ২০ কোটির ভাবনা",
-      "summary": "গম্বুজাকৃতি প্রেক্ষাগৃহে থ্রি-ডি পর্দায় দেখা যাবে বক্সার অরণ্য।",
-      "body": [
-        "আলিপুরদুয়ারের রাজাভাতখাওয়ায় প্রকৃতিবীক্ষণ কেন্দ্রের পাশে ভার্চুয়াল জঙ্গল সাফারি গড়ার পরিকল্পনা করছে প্রশাসন। আনুমানিক খরচ প্রায় ২০ কোটি টাকা।",
-        "চার দিক ঘেরা পর্দা, ভিআর প্রযুক্তি আর নড়াচড়া করা আসনে বসে দর্শক পাবেন জঙ্গলে ঘোরার স্বাদ। বন দফতরের যুক্তি, আসল সাফারিতে সব সময় বন্যপ্রাণীর দেখা মেলে না, টিকিটও কম।",
-        "প্রকল্পটি এখনও প্রাথমিক স্তরে। রাজ্যের সম্মতি মিললে তবেই কাজ এগোবে।"
-      ],
-      "photo": {
-        "file": "buxa-jayanti.jpg",
-        "alt": "বক্সার জয়ন্তী নদীর পাথুরে চর",
-        "caption": "জয়ন্তী নদী, বক্সা ব্যাঘ্র প্রকল্প। ফাইল ছবি",
-        "author": "Jprojit",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "page": "https://commons.wikimedia.org/wiki/File:Jayanti_river_at_Buxa_tiger_reserve_01.jpg"
-      },
-      "sources": [
-        {
-          "name": "উত্তরবঙ্গ সংবাদ",
-          "url": "https://uttarbangasambad.com/alipurduar-rajabhatkhawa-virtual-jungle-safari-buxa-tiger-reserve-alipurduar/"
-        }
-      ]
-    },
-    {
-      "slug": "cooch-behar-double-decker",
-      "category": "পশ্চিমবঙ্গ",
-      "districts": [
-        "কোচবিহার",
-        "আলিপুরদুয়ার"
-      ],
-      "title": "কোচবিহার থেকে জয়ন্তী দোতলা বাস, অনুমোদনের অপেক্ষায় এনবিএসটিসি",
-      "summary": "সমীক্ষা শেষ। চিলাপাতা, মাদারিহাট, রাজাভাতখাওয়া ছুঁয়ে যাওয়ার কথা বাসের।",
-      "body": [
-        "পর্যটকদের জন্য কোচবিহার শহর থেকে ডুয়ার্স ঘোরানোর দোতলা বাস নামাতে চায় উত্তরবঙ্গ রাষ্ট্রীয় পরিবহণ নিগম। পথের সমীক্ষা সেরে টাকা চেয়ে পরিবহণ দফতরে চিঠিও পাঠিয়েছে তারা।",
-        "খরচ ধরা হয়েছে দেড় থেকে দু’কোটি টাকা। বাস ডিজেল, সিএনজি না বিদ্যুতে চলবে, তা এখনও ঠিক হয়নি। ছাড়পত্র এলে নতুন বছরে পরিষেবা শুরু হতে পারে।"
-      ],
-      "photo": {
-        "file": "cooch-behar-palace.jpg",
-        "alt": "কোচবিহার রাজবাড়ি ও সামনের বাগান",
-        "caption": "কোচবিহার রাজবাড়ি। ফাইল ছবি",
-        "author": "Amartyabag",
-        "license": "CC BY-SA 3.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-        "page": "https://commons.wikimedia.org/wiki/File:Cooch_Behar_Palace_in_Cooch_Behar.JPG"
-      },
-      "sources": [
-        {
-          "name": "উত্তরবঙ্গ সংবাদ",
-          "url": "https://uttarbangasambad.com/nbstc-double-decker-bus-nbstc-new-double-decker-bus-dooars-tourism-cooch-behar-jayanti/"
-        }
-      ]
-    },
-    {
-      "slug": "balurghat-bus-strike",
-      "category": "পশ্চিমবঙ্গ",
-      "districts": [
-        "দক্ষিণ দিনাজপুর"
-      ],
-      "title": "মালিক-শ্রমিক বিরোধে বাস ধর্মঘট দক্ষিণ দিনাজপুরে, ভোগান্তি যাত্রীদের",
-      "summary": "বৃহস্পতিবার থেকে অনির্দিষ্ট কালের ধর্মঘট ডেকেছেন বাস মালিকেরা।",
-      "body": [
-        "কোন বাস কখন ছাড়বে, সেই ‘চেন’ ব্যবস্থা নিয়ে বাস মালিক ও শ্রমিক সংগঠন বিএমএসের বিরোধে বৃহস্পতিবার থেকে বেসরকারি বাস বন্ধ হয়ে যায় জেলায়। অটো-টোটোয় বেশি ভাড়া গুনতে হয় যাত্রীদের।",
-        "মালিকদের অভিযোগ, তাঁদের সংগঠনের অফিস দখল করে নথি সরানো হয়েছে, চালু করা হচ্ছে সমান্তরাল ব্যবস্থা। শ্রমিকদের পাল্টা দাবি, কাজের নিশ্চয়তা বা নিয়মিত বেতন চাই। জেলাশাসকের হস্তক্ষেপও চেয়েছেন তাঁরা।",
-        "বালুরঘাট বাসস্ট্যান্ডে পুলিশ মোতায়েন করা হয়। ধর্মঘট মিটেছে কি না, শুক্রবার রাত পর্যন্ত নিশ্চিত হওয়া যায়নি। বেরোনোর আগে খোঁজ নিয়ে নিন।"
-      ],
-      "photo": {
-        "file": "balurghat-atreyi.jpg",
-        "alt": "আত্রেয়ী নদীর উপর সেতু, নীচে নৌকা",
-        "caption": "আত্রেয়ী সেতু, বালুরঘাট। ফাইল ছবি",
-        "author": "Iniladri2014",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "page": "https://commons.wikimedia.org/wiki/File:%E0%A6%86%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%AF%E0%A6%BC%E0%A7%80_%E0%A6%AC%E0%A7%8D%E0%A6%B0%E0%A7%80%E0%A6%9C_...._%E0%A6%AC%E0%A6%BE%E0%A6%B2%E0%A7%81%E0%A6%B0%E0%A6%98%E0%A6%BE%E0%A6%9F_%E0%A6%B6%E0%A6%B9%E0%A6%B0.jpg"
-      },
-      "sources": [
-        {
-          "name": "উত্তরবঙ্গ সংবাদ",
-          "url": "https://uttarbangasambad.com/dakshin-dinajpur-private-bus-strike-balurghat/"
-        },
-        {
-          "name": "বর্তমান",
-          "url": "https://bartamanpatrika.com/news/bus-owners-in-south-dinajpur-have-called-for-a-strike-today-passengers-face-potential-hardship"
-        }
-      ]
-    },
-    {
-      "slug": "kuldakanta-shield-east-bengal",
-      "category": "খেলা",
-      "districts": [
-        "উত্তর দিনাজপুর"
-      ],
-      "title": "রায়গঞ্জে কুলদাকান্ত শিল্ড জিতল ইস্টবেঙ্গলের রিজার্ভ দল",
-      "summary": "ফাইনালে ডিএফইউসি-কে ৩-০ গোলে হারাল লাল-হলুদ।",
-      "body": [
-        "বৃহস্পতিবার রায়গঞ্জে প্রতিযোগিতার ফাইনালে একতরফা জয় পেল ইস্টবেঙ্গলের রিজার্ভ দল। গোল করেন আকাশ হেমব্রম, রিকি সিংহ ও বিজয় মুর্মু।",
-        "এই নিয়ে তিন বার কুলদাকান্ত শিল্ড ঘরে তুলল তারা।"
-      ],
-      "photo": {
-        "file": "raiganj-station.jpg",
-        "alt": "রায়গঞ্জ রেল স্টেশনের সামনের চত্বর",
-        "caption": "রায়গঞ্জ স্টেশন। ফাইল ছবি, ২০২৬",
-        "author": "CSMention269",
-        "license": "CC0",
-        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "page": "https://commons.wikimedia.org/wiki/File:Raiganj_station_in_2026.jpg"
-      },
-      "sources": [
-        {
-          "name": "বর্তমান",
-          "url": "https://bartamanpatrika.com/news/east-bengal-champions-of-the-kuldakanta-shield-in-commanding-fashion"
-        }
-      ]
-    },
-    {
-      "slug": "bangaon-farmer-id-paddy",
-      "category": "পশ্চিমবঙ্গ",
-      "districts": [
-        "উত্তর ২৪ পরগনা"
-      ],
-      "title": "জমির তথ্য পোর্টালে নেই, ধান বেচতে আটকাচ্ছেন কৃষক, বনগাঁয় পাইলট প্রকল্প",
-      "summary": "সরকারকে ধান বিক্রি করতে লাগছে ‘ফার্মার আইডি’।",
-      "body": [
-        "সরকারি শিবিরে ধান বেচতে কৃষক পরিচয়পত্র এখন বাধ্যতামূলক। কিন্তু অনেকের জমির নথি ভূমি দফতরের পোর্টালে না থাকায় সেই কার্ড হচ্ছে না। জট কাটাতে এমন মৌজা চিহ্নিত করে বনগাঁয় পরীক্ষামূলক কাজ শুরু হবে।",
-        "উত্তর ২৪ পরগনায় এ পর্যন্ত কেনা হয়েছে প্রায় ৩০ হাজার টন ধান। লক্ষ্যমাত্রা ২ লক্ষ ৩৭ হাজার টন। সহায়ক মূল্য কুইন্টাল প্রতি ২,৬৪১ টাকা, কেনা চলবে ৩০ জুন পর্যন্ত।",
-        "২৭ ডিসেম্বর পর্যালোচনা বৈঠক করবেন খাদ্যমন্ত্রী অশোক কীর্তনিয়া।"
-      ],
-      "photo": {
-        "file": "paddy-ripening.jpg",
-        "alt": "খেতে পাকছে ধানের শিষ",
-        "caption": "পশ্চিমবঙ্গের ধানখেত। ফাইল ছবি",
-        "author": "Apurv013",
-        "license": "CC0",
-        "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
-        "page": "https://commons.wikimedia.org/wiki/File:Oryza_Sativa,_Paddy_Harvest_(%E0%A6%A7%E0%A6%BE%E0%A6%A8%E0%A6%9A%E0%A6%BE%E0%A6%B7)_in_West_Bengal_2.jpg"
-      },
-      "sources": [
-        {
-          "name": "বর্তমান",
-          "url": "https://bartamanpatrika.com/news/farmer-id-required-for-paddy-sales-food-minister-takes-steps-to-resolve-bottlenecks"
-        }
-      ]
-    },
-    {
-      "slug": "jharkhali-no-tiger",
-      "category": "পশ্চিমবঙ্গ",
-      "districts": [
-        "দক্ষিণ ২৪ পরগনা"
-      ],
-      "title": "ভরা মরসুমে বাঘ নেই ঝড়খালিতে, ফাঁকা খাঁচা দেখে ফিরছেন পর্যটকেরা",
-      "summary": "বয়স ও অসুখে একে একে মারা গিয়েছে কেন্দ্রের তিনটি বাঘ।",
-      "body": [
-        "সুন্দরবনের ঝড়খালি পুনর্বাসন কেন্দ্রে এই প্রথম শীতে কোনও বাঘ নেই। না জেনে এসে হতাশ হচ্ছেন অনেকে। কুমির আর হরিণ অবশ্য দেখা যাচ্ছে।",
-        "বছরে লাখখানেকের বেশি মানুষ এখানে আসেন। নতুন বাঘ আনার সিদ্ধান্ত এখনও হয়নি।",
-        "বাসন্তীর বিধায়ক নীলিমা মিস্ত্রি জানিয়েছেন, গঙ্গাসাগর মেলার পরে বিষয়টি নিয়ে আধিকারিকদের সঙ্গে কথা বলবেন। তাঁর কথায়, এটি উদ্ধারকেন্দ্র বলে বাঘ আনার অনেক নিয়ম রয়েছে।"
-      ],
-      "photo": {
-        "file": "sundarban-boat.jpg",
-        "alt": "সুন্দরবনের নদীতে নোঙর করা নৌকা",
-        "caption": "সুন্দরবন। ফাইল ছবি",
-        "author": "Pinakpani",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "page": "https://commons.wikimedia.org/wiki/File:Government_Boats_in_Sundarban,_West_Bengal_03.jpg"
-      },
-      "sources": [
-        {
-          "name": "বর্তমান",
-          "url": "https://bartamanpatrika.com/news/empty-cages-at-the-jharkhali-rehabilitation-centreno-tigers-to-be-seen-leaving-tourists-disappointed-during-the-peak-season"
-        }
-      ]
-    },
-    {
-      "slug": "bishnupur-mela",
-      "category": "পশ্চিমবঙ্গ",
-      "districts": [
-        "বাঁকুড়া"
-      ],
-      "title": "মন্দিরনগরীতে চলছে বিষ্ণুপুর মেলা, শেষ ২৯ ডিসেম্বর",
-      "summary": "৩৯তম বছরের থিম ‘বন্দে মাতরম্’।",
-      "body": [
-        "বাঁকুড়ার বিষ্ণুপুরে হাই স্কুল ও কে জি ইঞ্জিনিয়ারিং ইনস্টিটিউটের মাঠে ২৩ ডিসেম্বর থেকে চলছে ৩৯তম বিষ্ণুপুর মেলা। পর্যটন, সংস্কৃতি ও হস্তশিল্পকে ঘিরেই এই আয়োজন।",
-        "মেলার আগে শহরের পাঁচিলে আঁকা হয়েছে দলমাদল কামান, পোড়ামাটির হাতি-ঘোড়া আর প্রাচীন মন্দিরের ছবি। মেলা দেখতে গেলে ঘুরে নেওয়া যায় রাসমঞ্চও।"
-      ],
-      "photo": {
-        "file": "bishnupur-rasmancha.jpg",
-        "alt": "বিষ্ণুপুরের ইটের তৈরি রাসমঞ্চ",
-        "caption": "রাসমঞ্চ, বিষ্ণুপুর। ফাইল ছবি",
-        "author": "Dishani saha",
-        "license": "CC BY-SA 4.0",
-        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-        "page": "https://commons.wikimedia.org/wiki/File:Rasmancha_at_Bishnupur,_WB.jpg"
-      },
-      "sources": [
-        {
-          "name": "বিষ্ণুপুর মেলা কমিটি",
-          "url": "https://www.bishnupurmela.in/"
-        },
-        {
-          "name": "বর্তমান",
-          "url": "https://bartamanpatrika.com/news/from-terracotta-elephants-and-horses-to-the-dalamadal-cannonbishnupurs-walls-are-being-adorned-with-images"
-        }
-      ]
+     "name": "Millennium Post",
+     "url": "https://www.millenniumpost.in/big-stories/mine-rescue-ops-12th-day-34-of-36-bodies-identified-32-handed-over-688270"
     }
-  ]
+   ]
+  },
+  {
+   "slug": "rubel-sheikh-police-encounter",
+   "category": "পশ্চিমবঙ্গ",
+   "districts": [
+    "মুর্শিদাবাদ",
+    "নদিয়া"
+   ],
+   "title": "পুলিশের গুলিতে মৃত রানিনগরের ট্রাকচালক রুবেল শেখ, ‘সাজানো’ বলছে পরিবার",
+   "summary": "পুলিশের দাবি আত্মরক্ষা। হাই কোর্টে যাওয়ার কথা জানিয়েছে পরিবার, মর্গের সামনে বিক্ষোভ চালকদের।",
+   "body": [
+    "কালীগঞ্জের স্কুলগাড়ি দুর্ঘটনায় ধৃত ট্রাকচালক রুবেল শেখ শুক্রবার ভোরে পুলিশের গুলিতে মারা গিয়েছেন। তাঁর বাড়ি মুর্শিদাবাদের রানিনগরে। বুধবার দৌলতাবাদ থেকে তাঁকে ধরা হয়, বৃহস্পতিবার আদালত তাঁকে পুলিশি হেফাজতে পাঠায়।",
+    "পুলিশের বক্তব্য, রাত আড়াইটে নাগাদ পেটে ব্যথার কথা বলায় তাঁকে হাসপাতালে নিয়ে যাওয়া হচ্ছিল। দেবগ্রাম-কালীগঞ্জ রাস্তায় গাড়ি থামাতেই তিনি এক পুলিশকর্মীর রিভলভার কেড়ে দু’রাউন্ড গুলি চালিয়ে পালাতে যান। পাল্টা গুলি চালান এক সাব-ইনস্পেক্টর। এই দাবি স্বাধীন ভাবে যাচাই করা যায়নি।",
+    "রুবেলের মা ফিরোজা বিবি ও স্ত্রী চাঁদমিনা বিবি পুলিশের কথা মানতে নারাজ। তাঁদের অভিযোগ, চক্রান্ত করে তাঁকে মেরে ফেলা হয়েছে। নিরপেক্ষ তদন্ত চেয়ে কলকাতা হাই কোর্টে যেতে চায় পরিবার। দুর্ঘটনায় মৃত এক পড়ুয়ার কাকাও বলেছেন, তাঁরা আদালতে বিচার চেয়েছিলেন, এনকাউন্টার নয়।",
+    "তৃণমূল সাংসদ সৌগত রায় ঘটনার নিন্দা করেছেন। প্রদেশ কংগ্রেস সভাপতি শুভঙ্কর সরকার একে ‘সাজানো’ বলে তদন্ত দাবি করেছেন। বিজেপির রাজ্য সভাপতি শমীক ভট্টাচার্য পুলিশের পাশে দাঁড়িয়ে বলেছেন, গুরুতর অপরাধে সরকার কোনও আপস করবে না।",
+    "শুক্রবার সন্ধ্যায় কৃষ্ণনগরের শক্তিনগর জেলা হাসপাতালে ম্যাজিস্ট্রেটের উপস্থিতিতে ময়নাতদন্ত শুরু হয়। রাতে দেহ বার করার সময় শববাহী গাড়ির সামনে শুয়ে পড়েন ট্রাকচালকেরা। শেষে তাঁদের পছন্দের গাড়িতেই দেহ নিয়ে যাওয়া হয়।"
+   ],
+   "photo": {
+    "file": "nh31-trucks.jpg",
+    "alt": "জাতীয় সড়কে দাঁড়িয়ে ও চলন্ত ট্রাক",
+    "caption": "পশ্চিমবঙ্গের ৩১ নম্বর জাতীয় সড়ক। প্রতীকী ছবি, ঘটনাস্থলের নয়",
+    "author": "Pinakpani",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:NH_31_in_West_Bengal_01.jpg"
+   },
+   "sources": [
+    {
+     "name": "The Hans India",
+     "url": "https://www.thehansindia.com/news/national/bengal-truck-driver-rubel-sheikh-killed-in-police-encounter-tmc-congress-question-police-action-1155692"
+    },
+    {
+     "name": "NationPress",
+     "url": "https://www.nationpress.com/national/nadia-encounter-kin-allege-conspiracy-eye-hc"
+    },
+    {
+     "name": "এশিয়ানেট নিউজ বাংলা",
+     "url": "https://bangla.asianetnews.com/west-bengal/nadia-encounter-lorry-driver-rubel-death-wife-accuses-police/articleshow-9vht0ig"
+    },
+    {
+     "name": "সংবাদ প্রতিদিন",
+     "url": "https://m.sangbadpratidin.in/article/bengal/nadia-pool-car-accident-uncle-of-uncle-of-pool-car-accident-victim-reacts-on-encounter/pid/1489616"
+    },
+    {
+     "name": "বর্তমান",
+     "url": "https://bartamanpatrika.com/news/protests-erupted-as-the-body-was-brought-out-from-the-morgue-lorry-drivers-lay-down-in-front-of-the-hearse"
+    }
+   ]
+  },
+  {
+   "slug": "kaliganj-school-van-crash",
+   "category": "পশ্চিমবঙ্গ",
+   "districts": [
+    "নদিয়া"
+   ],
+   "title": "কালীগঞ্জের দুর্ঘটনা: নিহতদের পরিবারকে ১২ লক্ষ, রাজ্য জুড়ে স্কুলগাড়ি পরীক্ষার নির্দেশ",
+   "summary": "আহতদের ২ লক্ষ টাকা দেওয়ার কথা জানিয়েছেন মুখ্যমন্ত্রী।",
+   "body": [
+    "বুধবার নদিয়ার কালীগঞ্জে জাতীয় সড়কে দুই ট্রাকের মাঝে পড়ে একটি স্কুলগাড়ি। মৃত্যু হয় দুই পড়ুয়া ও গাড়ির চালকের, আহত ১৭ জন পড়ুয়া। নিহতদের পরিবারকে ১২ লক্ষ এবং আহতদের ২ লক্ষ টাকা দেওয়ার কথা জানিয়েছেন মুখ্যমন্ত্রী।",
+    "রাজ্য জুড়ে পড়ুয়াদের গাড়ি পরীক্ষা করে দেখার নির্দেশ দিয়েছে পরিবহণ দফতর। মুখ্যমন্ত্রীর বক্তব্য, গাড়িটিতে অতিরিক্ত পড়ুয়া তোলা হয়েছিল।",
+    "এই ঘটনায় ধৃত এক ট্রাকচালক শুক্রবার ভোরে পুলিশের গুলিতে মারা গিয়েছেন। সে খবর আলাদা প্রতিবেদনে।"
+   ],
+   "photo": {
+    "file": "aiims-kalyani.jpg",
+    "alt": "কল্যাণী এইমসের সামনের রাস্তা",
+    "caption": "কল্যাণী এইমস চত্বর, এখানে ভর্তি আহত পড়ুয়াদের একাংশ। ফাইল ছবি",
+    "author": "Pinakpani",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Kalyani_AIIMS_building,_Kalyani,_Basantapur,_Nadia_02.jpg"
+   },
+   "sources": [
+    {
+     "name": "Millennium Post",
+     "url": "https://www.millenniumpost.in/bengal/cm-announces-aid-for-kaliganj-accident-victims-families-688298"
+    },
+    {
+     "name": "বর্তমান (পুলিশের বক্তব্য)",
+     "url": "https://bartamanpatrika.com/news/rubel-sheikh-dies-in-a-shootout-after-attempting-to-escape-by-snatching-a-police-pistol"
+    },
+    {
+     "name": "বর্তমান (পরিবারের বক্তব্য)",
+     "url": "https://bartamanpatrika.com/news/our-son-was-murdered-in-cold-blood-alleges-firoza-bibi-mother-of-truck-driver-rubel"
+    },
+    {
+     "name": "India Hood",
+     "url": "https://indiahood.in/news/top-10/top-10-bangla-news-in-west-bengal-and-india-25-december-2026-sm-25-12/456411/"
+    }
+   ]
+  },
+  {
+   "slug": "atal-krishak-samman-nidhi",
+   "category": "পশ্চিমবঙ্গ",
+   "title": "কাটোয়ায় চালু অটল কৃষক সম্মান নিধি, টাকা পাবেন ৩৩ লক্ষের বেশি কৃষক",
+   "summary": "রাজ্যের নতুন কৃষক সহায়তা প্রকল্পে মোট ১,৬১০ কোটি টাকা সরাসরি ব্যাঙ্ক অ্যাকাউন্টে পাঠানোর কথা জানিয়েছেন মুখ্যমন্ত্রী।",
+   "body": [
+    "শুক্রবার পূর্ব বর্ধমানের কাটোয়ায় এক অনুষ্ঠানে ‘অটল কৃষক সম্মান নিধি’ প্রকল্পের সূচনা করলেন মুখ্যমন্ত্রী শুভেন্দু অধিকারী। প্রাক্তন প্রধানমন্ত্রী অটলবিহারী বাজপেয়ীর জন্মদিনে শুরু হল এই প্রকল্প।",
+    "কার জমি কতটা, তার উপর নির্ভর করছে টাকার অঙ্ক। প্রথম কিস্তিতে ৪০ শতকের বেশি জমির মালিক পাবেন ৬,০০০ টাকা। তার কম জমি থাকলে মিলবে ৪,০০০ টাকা।",
+    "কেন্দ্রের পিএম-কিসান ও রাজ্যের এই প্রকল্প মিলিয়ে উপভোক্তার সংখ্যা প্রায় ৪৭ লক্ষ বলে সরকারের দাবি।"
+   ],
+   "photo": {
+    "file": "bardhaman-paddy.jpg",
+    "alt": "পূর্ব বর্ধমানের সবুজ ধানখেত",
+    "caption": "পূর্ব বর্ধমানের ধানখেত। ফাইল ছবি",
+    "author": "Sohom data",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Paddy_fields_in_Purba_Bardhaman.jpg"
+   },
+   "sources": [
+    {
+     "name": "Deccan Herald / PTI",
+     "url": "https://www.deccanherald.com/india/west-bengal/bengal-cm-adhikari-launches-scheme-for-financial-aid-to-farmers-rs-1610-crore-to-be-transferred-to-33-lakh-4267356"
+    },
+    {
+     "name": "Punjab Kesari / IANS",
+     "url": "https://english.punjabkesari.com/india/atal-krishak-samman-nidhi-scheme-launched-in-bengal-to-benefit-33-lakh-farmers"
+    }
+   ],
+   "districts": [
+    "পূর্ব বর্ধমান"
+   ]
+  },
+  {
+   "slug": "small-churches-christmas-curtailed",
+   "category": "পশ্চিমবঙ্গ",
+   "districts": [
+    "হুগলি",
+    "পশ্চিম মেদিনীপুর",
+    "হাওড়া"
+   ],
+   "title": "হুমকির অভিযোগ, বড়দিনের অনুষ্ঠান ছাঁটল কয়েকটি জেলার ছোট গির্জা",
+   "summary": "ধনিয়াখালিতে প্রার্থনার সময় গির্জায় ঢুকে পড়েন বিক্ষোভকারীরা, পুলিশ তাঁদের সরায়।",
+   "body": [
+    "হামলা ও হুমকির আশঙ্কায় রাজ্যের কয়েকটি ছোট গির্জা বড়দিনের অনুষ্ঠান কাটছাঁট বা বাতিল করেছে। ন্যাশনাল ক্রিশ্চান কাউন্সিলের দাবি, হুগলি, হাওড়া, পূর্ব বর্ধমান ও দুই মেদিনীপুর থেকে হুমকির খবর এসেছে। তারা একটি কন্ট্রোল রুমও খুলেছে।",
+    "বৃহস্পতিবার হুগলির ধনিয়াখালির একটি গির্জায় শতাধিক মানুষের প্রার্থনার মধ্যে একদল লোক ঢুকে অনুষ্ঠান বন্ধের দাবি তোলেন। পুলিশ এসে তাঁদের বার করে দেয়। পশ্চিম মেদিনীপুরেও একটি অনুষ্ঠানে বাধা দেওয়ার অভিযোগ উঠেছে।",
+    "হুগলির আর একটি ঘটনায় বজরং দলের দিকে আঙুল উঠলেও সংগঠনটি তা অস্বীকার করেছে। বড়দিনের আগের দিন খ্রিস্টান ধর্মগুরুদের সঙ্গে বৈঠক করেন মুখ্যমন্ত্রী শুভেন্দু অধিকারী।"
+   ],
+   "photo": {
+    "file": "bandel-church.jpg",
+    "alt": "হুগলির ব্যান্ডেল গির্জার ঘড়িঘর",
+    "caption": "ব্যান্ডেল গির্জা। প্রতীকী ছবি, খবরের ঘটনার সঙ্গে যুক্ত নয়",
+    "author": "Pinakpani",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Bandel_Roman_Catholic_church_04.jpg"
+   },
+   "sources": [
+    {
+     "name": "National Herald",
+     "url": "https://www.nationalheraldindia.com/national/christmas-2026-church-disruptions-bengal-indore-hanuman-santa"
+    },
+    {
+     "name": "WION",
+     "url": "https://www.wionews.com/india-news/west-bengal-churches-cancel-christmas-events-attacks-threats-1798193089609"
+    },
+    {
+     "name": "Scroll",
+     "url": "https://scroll.in/latest/1097986/bengal-christian-groups-allege-attacks-on-churches-and-christmas-gatherings"
+    }
+   ]
+  },
+  {
+   "slug": "north-india-fog-snow",
+   "category": "ভারত",
+   "title": "কুয়াশা আর তুষারপাতে উত্তর ভারতে বিপর্যস্ত উড়ান ও ট্রেন",
+   "summary": "শ্রীনগর বিমানবন্দরে উড়ান বন্ধ, দিল্লিতে দেরি শতাধিক বিমানের।",
+   "body": [
+    "বড়দিনের সকালে ঘন কুয়াশায় ঢাকা ছিল দিল্লি। এই নিয়ে টানা তিন দিন ব্যাহত হল রাজধানীর বিমান চলাচল। শুক্রবার সকালে দিল্লিমুখী ৪২টি ট্রেনও দেরিতে চলেছে।",
+    "রানওয়েতে বরফ জমায় শ্রীনগরে সব উড়ান বাতিল হয়। জম্মু-কাশ্মীর ও হিমাচলে ভারী বৃষ্টি ও তুষারপাতের পূর্বাভাস দিয়েছে আবহাওয়া দফতর।",
+    "২৮ থেকে ৩০ ডিসেম্বর দিল্লি, হরিয়ানা, চণ্ডীগড় ও পঞ্জাবে খুব ঘন কুয়াশা হতে পারে। ওই দিকে যাওয়ার পরিকল্পনা থাকলে বেরোনোর আগে উড়ান বা ট্রেনের সময় দেখে নিন।"
+   ],
+   "photo": {
+    "file": "new-delhi-station-fog.jpg",
+    "alt": "কুয়াশায় ঢাকা নয়াদিল্লি স্টেশনের প্রবেশপথ",
+    "caption": "নয়াদিল্লি স্টেশনের সামনে। ফাইল ছবি, ৩১ ডিসেম্বর ২০১৭",
+    "author": "Sumita Roy Dutta",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Low_visibility_due_to_Smog_at_New_Delhi_Railway_station_31st_Dec_2017_after_9AM_DSCN8829_1.jpg"
+   },
+   "sources": [
+    {
+     "name": "DeshGujarat",
+     "url": "https://deshgujarat.com/2026/12/25/fog-snow-disrupt-flights-across-north-india/"
+    },
+    {
+     "name": "Daily Jagran",
+     "url": "https://www.thedailyjagran.com/india/news/weather-today-december-25-imd-warns-of-rain-snow-and-dense-fog-across-north-india-flights-cancelled-delayed-delhi-igi-airport-latest-updates-10341243"
+    }
+   ]
+  },
+  {
+   "slug": "india-sri-lanka-t20-series",
+   "category": "খেলা",
+   "title": "ঈশানের ৮২, এক ম্যাচ বাকি থাকতেই টি-২০ সিরিজ ভারতের",
+   "summary": "কটকে শ্রীলঙ্কাকে ৩০ রানে হারিয়ে ২-০ ব্যবধানে এগিয়ে গেল ভারত।",
+   "body": [
+    "বৃহস্পতিবার বারাবাটি স্টেডিয়ামে প্রথমে ব্যাট করে ভারত তোলে ৮ উইকেটে ১৯১। পিঠের ব্যথা নিয়েই ৫৪ বলে ৮২ করেন ঈশান কিশান।",
+    "রান তাড়া করতে নেমে শ্রীলঙ্কা থামে ৭ উইকেটে ১৬১ রানে। দুই উইকেট নেন অর্শদীপ সিংহ। ম্যাচের সেরা ঈশান।",
+    "২০২৬ সালে আন্তর্জাতিক টি-২০-তে ঈশানের রান দাঁড়াল ১,৩৪৩। আইসিসি-র পূর্ণ সদস্য দেশের কোনও ব্যাটার এক বছরে এত রান করেননি।"
+   ],
+   "photo": {
+    "file": "barabati-stadium.jpg",
+    "alt": "দর্শকে ভরা কটকের বারাবাটি স্টেডিয়াম",
+    "caption": "কটকের বারাবাটি স্টেডিয়াম। ফাইল ছবি, ২০১২",
+    "author": "Kamalakanta777",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Barabati_stadium_ipl_Match.JPG"
+   },
+   "sources": [
+    {
+     "name": "ESPNcricinfo",
+     "url": "https://www.cricinfo.com/series/sri-lanka-in-india-2026-27-1529220/india-vs-sri-lanka-2nd-t20i-1529239/match-report"
+    },
+    {
+     "name": "Deccan Herald",
+     "url": "https://www.deccanherald.com/sports/cricket/kishans-fiery-82-seals-t20i-series-for-india-against-sri-lanka-4266941"
+    }
+   ]
+  },
+  {
+   "slug": "park-street-christmas-security",
+   "category": "কলকাতা",
+   "title": "বড়দিনের পার্ক স্ট্রিটে ১,৪০০ পুলিশ, নজর রাখছে ১১টি ওয়াচটাওয়ার",
+   "summary": "ভিড় ৮০ হাজার ছাড়ালে গাড়ি থামিয়ে রাস্তা শুধু পথচারীদের জন্য খুলে দেওয়া হতে পারে।",
+   "body": [
+    "বড়দিনের ভিড় সামলাতে পার্ক স্ট্রিট ও আশপাশের এলাকাকে ন’টি ভাগে ভাগ করেছে কলকাতা পুলিশ। সাদা পোশাকের পুলিশও রয়েছে ভিড়ের মধ্যে।",
+    "যান নিয়ন্ত্রণ শুরু হয়েছে ২৪ ডিসেম্বর থেকেই। এলাকায় সিসিটিভি নজরদারির পাশাপাশি তৈরি রাখা হয়েছে চিকিৎসক দল ও অ্যাম্বুল্যান্স।",
+    "অতিরিক্ত ভিড় এড়াতে বড়দিন ও বর্ষশেষের দিন অ্যালেন পার্ক বন্ধ থাকছে।"
+   ],
+   "photo": {
+    "file": "park-street-lights.jpg",
+    "alt": "পার্ক স্ট্রিটে বড়দিনের নীল-সাদা আলোর সাজ",
+    "caption": "পার্ক স্ট্রিটে বড়দিনের আলো। ফাইল ছবি",
+    "author": "Dibyendutwipzbiswas",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Christmas_decorations_and_lightings_at_Park_Street,_Kolkata.jpg"
+   },
+   "sources": [
+    {
+     "name": "NewsBytes",
+     "url": "https://www.newsbytesapp.com/news/india/kolkata-police-tighten-security-for-christmas-crowds-on-park-street/tldr"
+    }
+   ],
+   "districts": [
+    "কলকাতা"
+   ]
+  },
+  {
+   "slug": "kolkata-weather-christmas",
+   "category": "কলকাতা",
+   "title": "বড়দিনে জাঁকিয়ে শীত নেই কলকাতায়, ভোরে-রাতে থাকবে শিরশিরানি",
+   "summary": "আপাতত শহরের সর্বনিম্ন তাপমাত্রা ১২ ডিগ্রির নীচে নামার সম্ভাবনা কম।",
+   "body": [
+    "পূর্বাভাস বলছে, ২৫ ডিসেম্বর কলকাতার সর্বোচ্চ তাপমাত্রা ২৫ আর সর্বনিম্ন ১৫ ডিগ্রি সেলসিয়াসের আশপাশে থাকবে। দক্ষিণবঙ্গে আগামী কয়েক দিন আবহাওয়া শুকনো।",
+    "তুলনায় বেশি ঠান্ডা থাকবে বীরভূম, বাঁকুড়া, পুরুলিয়া, ঝাড়গ্রামের মতো পশ্চিমের জেলায়। মুর্শিদাবাদ ও পূর্ব বর্ধমানের কিছু অংশে সকালে কুয়াশা হতে পারে।",
+    "উত্তরবঙ্গের পাহাড়ে ঠান্ডা বজায় থাকবে। দার্জিলিঙের দু’-এক জায়গায় হালকা থেকে মাঝারি বৃষ্টিও হতে পারে।"
+   ],
+   "photo": {
+    "file": "victoria-memorial-fog.jpg",
+    "alt": "কুয়াশার সকালে ভিক্টোরিয়া মেমোরিয়াল",
+    "caption": "কুয়াশার সকালে ভিক্টোরিয়া। ফাইল ছবি, ২০১৪",
+    "author": "Sidvig",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Foggy_Victoria_Memorial.jpg"
+   },
+   "sources": [
+    {
+     "name": "Millennium Post",
+     "url": "https://www.millenniumpost.in/bengal/city-set-for-a-warmer-christmas-as-winter-chill-takes-a-backseat-688100"
+    }
+   ],
+   "districts": [
+    "কলকাতা"
+   ]
+  },
+  {
+   "slug": "sealdah-special-trains",
+   "category": "পশ্চিমবঙ্গ",
+   "title": "২৯ ডিসেম্বর ব্রিগেডে গীতাপাঠ, শিয়ালদহ রুটে চার জোড়া বিশেষ ট্রেন",
+   "summary": "লালগোলা, বনগাঁ, লক্ষ্মীকান্তপুর ও হাসনাবাদ থেকে চলবে বাড়তি ইএমইউ।",
+   "body": [
+    "মঙ্গলবার ব্রিগেড প্যারেড গ্রাউন্ডের অনুষ্ঠানের জন্য বাড়তি ট্রেনের কথা জানিয়েছে পূর্ব রেল। সব ক’টিই পথের প্রতিটি স্টেশনে থামবে।",
+    "শিয়ালদহের দিকে ট্রেন ছাড়বে লালগোলা থেকে রাত ২টোয়, হাসনাবাদ থেকে সকাল ৬টায়, লক্ষ্মীকান্তপুর থেকে ৬টা ১০-এ এবং বনগাঁ থেকে ৬টা ২৫-এ।",
+    "শিয়ালদহ থেকে ফেরার ট্রেন বিকেল ৫টায় লালগোলা, ৫টা ২৫-এ লক্ষ্মীকান্তপুর, ৫টা ৩২-এ হাসনাবাদ এবং ৫টা ৪৭-এ বনগাঁর উদ্দেশে।"
+   ],
+   "photo": {
+    "file": "sealdah-station.jpg",
+    "alt": "উপর থেকে শিয়ালদহ স্টেশন",
+    "caption": "শিয়ালদহ স্টেশন। ফাইল ছবি, ২০১৯",
+    "author": "Rikreloaded",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Kolkata-sealdah-station.jpg"
+   },
+   "sources": [
+    {
+     "name": "India Hood",
+     "url": "https://indiahood.in/news/west-bengal/sealdah-special-trains-gita-path-brigade-2026-swm-25-12/456275/"
+    }
+   ]
+  },
+  {
+   "slug": "murshidabad-health-recruitment",
+   "category": "শিক্ষা ও চাকরি",
+   "districts": [
+    "মুর্শিদাবাদ"
+   ],
+   "title": "মুর্শিদাবাদে স্বাস্থ্য দফতরে ১৮৪ পদে নিয়োগ, আবেদন শুরু",
+   "summary": "নার্স, ফার্মাসিস্ট, এএনএম-সহ ১২ ধরনের পদ। সবই চুক্তিভিত্তিক।",
+   "body": [
+    "জাতীয় স্বাস্থ্য মিশনের অধীনে মুর্শিদাবাদ জেলায় ১৮৪টি পদে চুক্তিভিত্তিক কর্মী নেবে জেলা স্বাস্থ্য দফতর। বৃহস্পতিবার থেকে অনলাইনে আবেদন নেওয়া শুরু হয়েছে।",
+    "সবচেয়ে বেশি পদ আশা কর্মসূচির ব্লক কোঅর্ডিনেটরের, ৫২টি। স্টাফ নার্স, এএনএম, ফার্মাসিস্ট, যক্ষ্মা বিভাগের কর্মী ও ব্লক ডেটা ম্যানেজারও নেওয়া হবে।",
+    "নাম নথিভুক্ত করতে হবে ১৪ জানুয়ারির মধ্যে, আবেদন জমার শেষ দিন ১৬ জানুয়ারি। ঠিকানা wbhealth.gov.in। পদ অনুযায়ী বয়স, যোগ্যতা ও বেতন আলাদা, তাই আবেদনের আগে সরকারি বিজ্ঞপ্তি দেখে নিন।"
+   ],
+   "photo": {
+    "file": "murshidabad-medical-college.jpg",
+    "alt": "মুর্শিদাবাদ মেডিক্যাল কলেজ হাসপাতালের ভবন",
+    "caption": "মুর্শিদাবাদ মেডিক্যাল কলেজ ও হাসপাতাল, বহরমপুর। ফাইল ছবি",
+    "author": "Sukdev Paul",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Murshidabad_Medical_College_and_Hospital,_Berhampore.JPG"
+   },
+   "sources": [
+    {
+     "name": "জেলা স্বাস্থ্য দফতরের বিজ্ঞপ্তি",
+     "url": "https://cdn.s3waas.gov.in/s3c9f0f895fb98ab9159f51fd0297e236d/uploads/2026/12/17979385953271.pdf"
+    },
+    {
+     "name": "FreeJobAlert",
+     "url": "https://www.freejobalert.com/articles/cmoh-murshidabad-recruitment-2026-anm-uhwc-staff-nurse-uhwc-3093263"
+    }
+   ]
+  },
+  {
+   "slug": "murshidabad-exam-prep-portal",
+   "category": "শিক্ষা ও চাকরি",
+   "districts": [
+    "মুর্শিদাবাদ"
+   ],
+   "title": "জয়েন্ট-নিটের প্রস্তুতি বিনা খরচে, মুর্শিদাবাদের স্কুলে স্কুলে নির্দেশ",
+   "summary": "‘এক্সাম প্রেপ করো’ পোর্টালে মিলবে ক্লাস, মক টেস্ট ও প্রশ্নের উত্তর।",
+   "body": [
+    "একাদশ ও দ্বাদশের পড়ুয়াদের বিনামূল্যের অনলাইন পোর্টাল ‘এক্সাম প্রেপ করো’-র কথা জানাতে মুর্শিদাবাদের সব স্কুলকে বৃহস্পতিবার নির্দেশ দিয়েছে জেলা শিক্ষা দফতর।",
+    "জেইই মেন ও নিটের জন্য সেখানে থাকছে রেকর্ড করা ক্লাস, মক টেস্ট এবং রোজ সরাসরি প্রশ্ন করার সুযোগ। ভাষা হিন্দি ও ইংরেজি। নবম-দশমের পড়ুয়ারা বিষয় বাছতে প্রবণতা যাচাইয়ের পরীক্ষা দিতে পারবে।",
+    "নাম তুলতে পড়ুয়াদের সাহায্য করবেন প্রধান শিক্ষকেরা। আগ্রহীরা নিজের স্কুলে খোঁজ নিন।"
+   ],
+   "photo": {
+    "file": "krishnath-college.jpg",
+    "alt": "খিলান দেওয়া কলেজের বারান্দা",
+    "caption": "কৃষ্ণনাথ কলেজ, বহরমপুর। ফাইল ছবি",
+    "author": "Tushar Singha",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Krishnath_College_Berhampore.jpg"
+   },
+   "sources": [
+    {
+     "name": "বর্তমান",
+     "url": "https://bartamanpatrika.com/news/free-exam-prep-karo-portal-for-students-in-murshidabad-brings-relief"
+    }
+   ]
+  },
+  {
+   "slug": "murshidabad-tanga-online",
+   "category": "পশ্চিমবঙ্গ",
+   "districts": [
+    "মুর্শিদাবাদ"
+   ],
+   "title": "মুর্শিদাবাদে টাঙ্গা এবার অনলাইনে, বড়দিনে বন্ধ হাজারদুয়ারি",
+   "summary": "শনি ও রবিবার পর্যটকের ঢল নামবে বলে আশা হোটেল মালিকদের।",
+   "body": [
+    "নবাবের শহরে ঘোড়ার গাড়ি ভাড়া করতে আর রাস্তায় দাঁড়িয়ে দরাদরি করতে হবে না। শুক্রবার থেকে একটি বেসরকারি সংস্থার মাধ্যমে অনলাইনে টাঙ্গা বুক করা যাচ্ছে।",
+    "শুক্রবার বলে বড়দিনে বন্ধ ছিল হাজারদুয়ারি প্রাসাদ মিউজিয়াম। একই কারণে বন্ধ থাকবে ১ জানুয়ারিও। কাটরা মসজিদ, ইমামবাড়া, কাঠগোলা বাগান, মোতিঝিলের মতো জায়গা খোলা।",
+    "হোটেলে জানুয়ারির প্রথম সপ্তাহ পর্যন্ত ঘর ভর্তি বলে জানিয়েছেন এক মালিক। তবে বড়দিন আর নববর্ষে বাড়তি আয় হাতছাড়া হবে বলে আক্ষেপ টাঙ্গাচালকদের।"
+   ],
+   "photo": {
+    "file": "hazarduari.jpg",
+    "alt": "কামানের পাশ থেকে হাজারদুয়ারি প্রাসাদ",
+    "caption": "হাজারদুয়ারি প্রাসাদ, মুর্শিদাবাদ। ফাইল ছবি",
+    "author": "Keates 09",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Hazarduari_-_Murshidabad_-_West_Bengal.jpg"
+   },
+   "sources": [
+    {
+     "name": "বর্তমান",
+     "url": "https://bartamanpatrika.com/news/three-day-consecutive-holiday-murshidabad-hotel-owners-anticipate-an-influx-of-tourists"
+    },
+    {
+     "name": "বর্তমান",
+     "url": "https://bartamanpatrika.com/news/hazarduari-museum-will-be-closed-on-december-25-and-january-1"
+    }
+   ]
+  },
+  {
+   "slug": "kandi-paddy-sale-worry",
+   "category": "পশ্চিমবঙ্গ",
+   "districts": [
+    "মুর্শিদাবাদ"
+   ],
+   "title": "কুলোয় ঝাড়াইয়ে কতটা বাদ, সেই চিন্তায় কান্দির ধানচাষিরা",
+   "summary": "সরকারি শিবিরে ধান বেচতে এ বার নিয়ম বেশি কড়া বলে দাবি তাঁদের।",
+   "body": [
+    "সহায়ক মূল্যে ধান বেচতে গিয়ে কান্দি মহকুমার চাষিদের নজর এখন কুলোর দিকে। শিবিরে হাতে ঝেড়ে দেখা হচ্ছে, ধানে কতটা চিটে ও আবর্জনা রয়েছে।",
+    "প্রতি কিলোগ্রামে ২০ গ্রামের মধ্যে বাদ গেলে সমস্যা নেই। তার বেশি হলেই ধান বিক্রি আটকে যেতে পারে বলে জানাচ্ছেন চাষিরা। আর্দ্রতারও সীমা বাঁধা আছে।",
+    "ঝাড়াইয়ের কাজ করছেন মূলত স্বনির্ভর গোষ্ঠীর মহিলারা। এ নিয়ে খাদ্য দফতর বা চালকল মালিকদের বক্তব্য জানা যায়নি।"
+   ],
+   "photo": {
+    "file": "paddy-ripening.jpg",
+    "alt": "খেতে পাকছে ধানের শিষ",
+    "caption": "পশ্চিমবঙ্গের ধানখেত। ফাইল ছবি",
+    "author": "Apurv013",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Oryza_Sativa,_Paddy_Harvest_(%E0%A6%A7%E0%A6%BE%E0%A6%A8%E0%A6%9A%E0%A6%BE%E0%A6%B7)_in_West_Bengal_2.jpg"
+   },
+   "sources": [
+    {
+     "name": "বর্তমান",
+     "url": "https://bartamanpatrika.com/news/farmers-fortunes-hang-in-the-balance-when-it-comes-to-selling-their-paddy"
+    }
+   ]
+  },
+  {
+   "slug": "kandi-panchayat-assembly-hall",
+   "category": "পশ্চিমবঙ্গ",
+   "districts": [
+    "মুর্শিদাবাদ"
+   ],
+   "title": "বিধানসভার ধাঁচে পঞ্চায়েতের সভাকক্ষ, ছ’দশক পরেও দেখতে আসেন মানুষ",
+   "summary": "কান্দির যশোহরি আনুখা-১ পঞ্চায়েতে দু’পাশে বসেন শাসক ও বিরোধী সদস্যেরা।",
+   "body": [
+    "কান্দি ব্লকের যশোহরি আনুখা-১ গ্রাম পঞ্চায়েতের সভাকক্ষটি অবিকল ছোট বিধানসভা। এক দিকে শাসক, অন্য দিকে বিরোধীদের আসন। প্রধান বসেন স্পিকারের মতো আলাদা চেয়ারে।",
+    "প্রায় ছ’দশক আগে, পঞ্চায়েত ব্যবস্থা চালুর আগে কক্ষটি তৈরি হয় তৎকালীন কংগ্রেস বিধায়ক গোলবদন ত্রিবেদীর উদ্যোগে। এখনও সেখানেই বোর্ডের বৈঠক বসে, আসন প্রায় ৩২টি।",
+    "সম্প্রতি মেরামতির পর ঘরে কথা প্রতিধ্বনিত হচ্ছে। ছোট একটি কাজ করলেই তা ঠিক হবে বলে জানিয়েছেন প্রধান রুচিরা রায় ত্রিবেদী।"
+   ],
+   "photo": {
+    "file": "gram-panchayat-office.jpg",
+    "alt": "একটি গ্রাম পঞ্চায়েত কার্যালয়ের ভবন",
+    "caption": "মালদহের বিনোদপুর গ্রাম পঞ্চায়েত। প্রতীকী ছবি, কান্দির নয়",
+    "author": "Jiam Momin",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Binodpur_Gram_Panchayat.jpg"
+   },
+   "sources": [
+    {
+     "name": "বর্তমান",
+     "url": "https://bartamanpatrika.com/news/panchayat-meeting-room-modeled-after-the-legislative-assemblystill-catching-peoples-eyes-even-after-six-decades"
+    }
+   ]
+  },
+  {
+   "slug": "murshidabad-nawabi-mango",
+   "category": "পশ্চিমবঙ্গ",
+   "districts": [
+    "মুর্শিদাবাদ"
+   ],
+   "title": "নবাবি আমলে ২০০ জাতের আম, এখন টিকে ৪০-৫০",
+   "summary": "হারানো জাত ফেরানোর প্রকল্প থমকে, মন্ত্রীর কাছে আর্জি লালবাগের চাষিদের।",
+   "body": [
+    "মুর্শিদাবাদের হারিয়ে যাওয়া আম ফেরাতে বছর সাড়ে তিন আগে উদ্যোগ নিয়েছিল রাজ্যের উদ্যানপালন দফতর। খানপুর ও কদমশরিফ মৌজায় প্রায় ৩৩ একর জমিও চিহ্নিত হয়। তার পরে কাজ আর এগোয়নি বলে এই সপ্তাহের গোড়ায় প্রকাশিত রিপোর্টে জানানো হয়েছে।",
+    "চাষিদের হিসাবে, নবাবি বাগানে এক সময় প্রায় ২০০ জাতের আম ছিল। বসতি বাড়তে থাকায় বাগান কাটা পড়েছে।",
+    "প্রকল্প ফের চালু করতে এলাকার বিধায়ক তথা মন্ত্রী গৌরীশঙ্কর ঘোষের কাছে আবেদন করেছেন তাঁরা। মন্ত্রী চেষ্টা করার আশ্বাস দিয়েছেন।"
+   ],
+   "photo": {
+    "file": "murshidabad-mango-garden.jpg",
+    "alt": "সারি সারি আমগাছ",
+    "caption": "কাঠগোলা বাগানের আমগাছ, মুর্শিদাবাদ। ফাইল ছবি",
+    "author": "Biswarup Ganguly",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mango_Trees_-_Kathgola_Gardens_-_Murshidabad_2017-03-28_6002.JPG"
+   },
+   "sources": [
+    {
+     "name": "বর্তমান",
+     "url": "https://bartamanpatrika.com/news/government-initiative-to-revive-endangered-mango-varieties-stalls-farmers-turn-to-minister-gourishankar-ghosh-for-help"
+    }
+   ]
+  },
+  {
+   "slug": "four-new-medical-colleges",
+   "category": "পশ্চিমবঙ্গ",
+   "title": "রাজ্যে আরও চার মেডিক্যাল কলেজ, সায় মন্ত্রিসভার",
+   "summary": "কালিম্পং, আলিপুরদুয়ার, আসানসোল ও সিউড়িতে সরকারি-বেসরকারি যৌথ উদ্যোগে কলেজগুলি হবে।",
+   "body": [
+    "বৃহস্পতিবারের বৈঠকে চারটি নতুন মেডিক্যাল কলেজ গড়ার প্রস্তাবে অনুমোদন দিয়েছে রাজ্য মন্ত্রিসভা। প্রতিটিতে থাকবে ১৫০টি এমবিবিএস আসন, অর্থাৎ মোট ৬০০। কলেজগুলি যুক্ত থাকবে সংশ্লিষ্ট জেলা হাসপাতালের সঙ্গে।",
+    "একই বৈঠকে বিদ্যুৎ পরিকাঠামোর আধুনিকীকরণে ৫,১৫৬ কোটি টাকার প্রকল্পও ছাড়পত্র পেয়েছে। তার ৭০ শতাংশ টাকা দেবে দুই আন্তর্জাতিক ব্যাঙ্ক, বাকিটা রাজ্য।",
+    "সুন্দরবন, হাওড়া ও দুই ২৪ পরগনায় বাঁধ আর স্লুইস গেটের কাজের জন্য বরাদ্দ হয়েছে ৮.৫২ কোটি টাকা।"
+   ],
+   "photo": {
+    "file": "kolkata-medical-college.jpg",
+    "alt": "কলকাতা মেডিক্যাল কলেজের থামওয়ালা মূল ভবন",
+    "caption": "কলকাতা মেডিক্যাল কলেজ। ফাইল ছবি, ২০০৫",
+    "author": "Dwaipayanc",
+    "license": "পাবলিক ডোমেন",
+    "license_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Mchbuilding.JPG"
+   },
+   "sources": [
+    {
+     "name": "Millennium Post",
+     "url": "https://www.millenniumpost.in/bengal/bengal-cabinet-clears-four-new-medical-colleges-in-ppp-model-688254"
+    },
+    {
+     "name": "The Statesman",
+     "url": "https://www.thestatesman.com/cities/kolkata/four-medical-colleges-housing-aid-to-refugees-bengal-cabinet-gives-go-ahead-1503678356.html"
+    }
+   ],
+   "districts": [
+    "কালিম্পং",
+    "আলিপুরদুয়ার",
+    "পশ্চিম বর্ধমান",
+    "বীরভূম"
+   ]
+  },
+  {
+   "slug": "poush-mela-special-train",
+   "category": "পশ্চিমবঙ্গ",
+   "districts": [
+    "বীরভূম"
+   ],
+   "title": "পৌষমেলার ভিড় সামলাতে হাওড়া-বোলপুর বিশেষ ট্রেন, চলবে রবিবার পর্যন্ত",
+   "summary": "হাওড়া থেকে ছাড়বে বেলা ১১টা ১০-এ, ফেরার ট্রেন রাত ৮টা ২৫-এ।",
+   "body": [
+    "শান্তিনিকেতনের পৌষমেলার যাত্রীদের জন্য ২৫, ২৬ ও ২৭ ডিসেম্বর বাড়তি ট্রেন চালাচ্ছে পূর্ব রেল। হাওড়া থেকে বেলা ১১টা ১০-এ ছেড়ে ট্রেনটি বোলপুর পৌঁছবে দুপুর ২টোয়।",
+    "বোলপুর থেকে রাত ৮টা ২৫-এ ছেড়ে হাওড়ায় ফিরবে রাত সাড়ে ১১টায়। পথে থামবে ব্যান্ডেল, বর্ধমান ও গুসকরায়। সব কামরাই সাধারণ দ্বিতীয় শ্রেণির।",
+    "মেলা চলবে ২৮ ডিসেম্বর পর্যন্ত। বসেছে প্রায় ১,৬০০ স্টল। নিরাপত্তায় রয়েছে ৩৫০টি সিসি ক্যামেরা ও ১০টি ওয়াচটাওয়ার।"
+   ],
+   "photo": {
+    "file": "poush-mela.jpg",
+    "alt": "শান্তিনিকেতনের পৌষমেলায় দোকানের সারি",
+    "caption": "শান্তিনিকেতনের পৌষমেলা। ফাইল ছবি",
+    "author": "Shayaksen.ed",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Poush_Mela_Bazaar.JPG"
+   },
+   "sources": [
+    {
+     "name": "সংবাদ প্রতিদিন",
+     "url": "https://m.sangbadpratidin.in/article/bengal/special-trains-to-run-from-howrah-for-3-days-on-the-occasion-of-santiniketans-poush-mela/pid/1488812"
+    },
+    {
+     "name": "বর্তমান",
+     "url": "https://bartamanpatrika.com/news/eastern-railway-announces-two-special-trains-for-poush-mela"
+    }
+   ]
+  },
+  {
+   "slug": "digha-christmas-crowd",
+   "category": "পশ্চিমবঙ্গ",
+   "districts": [
+    "পূর্ব মেদিনীপুর"
+   ],
+   "title": "বড়দিনে দিঘায় প্রায় ৫০ হাজার পর্যটক, আকাশ থেকে নজর ড্রোনের",
+   "summary": "সমুদ্রে নামার সময় সতর্ক থাকতে বলেছে প্রশাসন, সমস্যায় পড়লে ফোন করা যাবে জেলাশাসককেও।",
+   "body": [
+    "ছুটির দিনে সৈকতে স্নান আর ঝাউবনে পিকনিক, শুক্রবার দুই-ই জমেছিল দিঘায়। এ দিন প্রায় ৫০ হাজার মানুষ এসেছেন বলে খবর।",
+    "বর্ষশেষ পর্যন্ত ভিড় থাকবে ধরে নিয়ে দিঘা, মন্দারমণি ও তাজপুরে ড্রোন, সাদা পোশাকের পুলিশ ও নুলিয়া রাখা হয়েছে। কিছু রাস্তা একমুখী।",
+    "গভীর জলে না যাওয়ার অনুরোধ করেছেন জেলাশাসক নিরঞ্জন কুমার। অসুবিধায় পড়লে পর্যটকেরা তাঁকে ৯৪৩৪০-০০৭০০ নম্বরে ফোন বা হোয়াটসঅ্যাপ করতে পারেন।"
+   ],
+   "photo": {
+    "file": "digha-beach.jpg",
+    "alt": "নিউ দিঘার সমুদ্রতট ও বাঁধানো পথ",
+    "caption": "নিউ দিঘার সমুদ্রতট। ফাইল ছবি",
+    "author": "Pinakpani",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:New_Digha_Sea_beach_in_Digha_01.jpg"
+   },
+   "sources": [
+    {
+     "name": "আজকাল",
+     "url": "https://www.aajkaal.in/west-bengal/christmas-holiday-rush-in-digha-packed-beaches-and-picnic-vibes-as-tourists-flock-to-bengal-favourite-sea-resort-525359"
+    },
+    {
+     "name": "বর্তমান",
+     "url": "https://bartamanpatrika.com/news/digha-decked-up-for-christmas-and-new-year-thronged-by-tourists"
+    }
+   ]
+  },
+  {
+   "slug": "gazole-highway-accident",
+   "category": "পশ্চিমবঙ্গ",
+   "districts": [
+    "মালদহ"
+   ],
+   "title": "ডুয়ার্স যাওয়ার পথে গাজোলে গাড়ি দুর্ঘটনা, মৃত্যু দুই যুবকের",
+   "summary": "১২ নম্বর জাতীয় সড়কে ভারী গাড়ির পিছনে ধাক্কা। আশঙ্কাজনক আর এক জন।",
+   "body": [
+    "শুক্রবার ভোরে মালদহের গাজোলে ঘাকশোল এলাকায় জাতীয় সড়কে একটি ছোট গাড়ি সামনের ভারী গাড়ির পিছনে ধাক্কা মারে। প্রাণ হারান দু’জন, আহত দু’জনের এক জনের অবস্থা সঙ্কটজনক।",
+    "চার জন উত্তর ২৪ পরগনার নিউ ব্যারাকপুর থেকে বৃহস্পতিবার রাতে রওনা হয়েছিলেন। গন্তব্য ছিল ডুয়ার্সের লাটাগুড়ি।",
+    "দীর্ঘ পথ চালানোর ক্লান্তিতে চালকের ঘুম এসে গিয়েছিল বলে পুলিশের প্রাথমিক অনুমান। তদন্ত শুরু হয়েছে।"
+   ],
+   "photo": {
+    "file": "nh49-kharagpur.jpg",
+    "alt": "জাতীয় সড়কে চলছে গাড়ি",
+    "caption": "৪৯ নম্বর জাতীয় সড়ক, খড়্গপুর। প্রতীকী ছবি",
+    "author": "Pinakpani",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:National_Highway_49_in_Kharagpur,_West_Bengal_12.jpg"
+   },
+   "sources": [
+    {
+     "name": "উত্তরবঙ্গ সংবাদ",
+     "url": "https://uttarbangasambad.com/gazole-nh-12-accident-dooars-trip-two-dead-new-barrackpore/"
+    },
+    {
+     "name": "সংবাদ প্রতিদিন",
+     "url": "https://www.sangbadpratidin.in/bengal/2-friends-die-in-road-accident-in-maldah/pid/1490387/"
+    }
+   ]
+  },
+  {
+   "slug": "siliguri-orange-festival",
+   "category": "পশ্চিমবঙ্গ",
+   "districts": [
+    "দার্জিলিং"
+   ],
+   "title": "শনিবার থেকে শিলিগুড়িতে কমলালেবু উৎসব, মিলবে চারাগাছও",
+   "summary": "কাওয়াখালির শিল্পী হাটে দু’দিনের আয়োজন করেছে রাজ্যের ক্ষুদ্রশিল্প দফতর।",
+   "body": [
+    "পাহাড়ের কমলালেবুর কদর ফেরাতে ২৬ ও ২৭ ডিসেম্বর শিলিগুড়ির পশ্চিমবঙ্গ শিল্পী হাটে বসছে উৎসব। প্রায় ১০টি স্টলে থাকবে দার্জিলিং, কালিম্পং, মিরিক, টোটোপাড়া ও ভুটানের লেবু।",
+    "কমলালেবুর রস, জ্যাম, আচার, কেক, মিষ্টির সঙ্গে কেনা যাবে গাছের চারাও। নিজের বাগানের লেবু নিয়ে প্রতিযোগিতায় নামতে পারবেন চাষিরা।"
+   ],
+   "photo": {
+    "file": "darjeeling-orange.jpg",
+    "alt": "গাছে ঝুলছে পাকা কমলালেবু",
+    "caption": "সিটংয়ের কমলালেবু বাগান, দার্জিলিং। ফাইল ছবি",
+    "author": "Auli Raha (অলি রাহা)",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Orange_Garden_in_Sittong,_Darjeeling.jpg"
+   },
+   "sources": [
+    {
+     "name": "Millennium Post",
+     "url": "https://www.millenniumpost.in/bengal/siliguri-to-host-orange-festival-showcasing-darjeelings-citrus-heritage-687096"
+    }
+   ]
+  },
+  {
+   "slug": "malbazar-railway-notice",
+   "category": "পশ্চিমবঙ্গ",
+   "districts": [
+    "জলপাইগুড়ি"
+   ],
+   "title": "রেলের নোটিশে উদ্বেগ মালবাজারে, কথা বলার আশ্বাস সাংসদের",
+   "summary": "জাতীয় সড়ক চওড়া করার মাপজোক শুরু হওয়ায় চিন্তায় ব্যবসায়ীরাও।",
+   "body": [
+    "রেলের জমিতে বহু দিন ধরে থাকা পরিবারগুলি সম্প্রতি নোটিশ পেয়েছে বলে জানিয়েছেন মালবাজারের বাসিন্দারা। উচ্ছেদের ভয় পাচ্ছেন তাঁরা। ১৭ নম্বর জাতীয় সড়ক চওড়া করার জন্য মাপজোক শুরু হওয়ায় দোকান হারানোর আশঙ্কা ব্যবসায়ীদের।",
+    "শুক্রবার তাঁদের সঙ্গে দেখা করেন জলপাইগুড়ির সাংসদ জয়ন্তকুমার রায়। রেল ও সড়ক কর্তৃপক্ষের সঙ্গে আলোচনা করবেন বলে জানিয়েছেন তিনি। এ নিয়ে রেল বা সড়ক কর্তৃপক্ষের বক্তব্য জানা যায়নি।"
+   ],
+   "photo": {
+    "file": "dooars-tea-garden.jpg",
+    "alt": "চা বাগানের ধারের দৃশ্য",
+    "caption": "চা বাগান। প্রতীকী ছবি",
+    "author": "শরদিন্দু ভট্টাচার্য্য",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%E0%A6%9A%E0%A6%BE_%E0%A6%AC%E0%A6%BE%E0%A6%97%E0%A6%BE%E0%A6%A8%E0%A7%87%E0%A6%B0_%E0%A6%A6%E0%A7%83%E0%A6%B6%E0%A7%8D%E0%A6%AF_%E0%A7%AF.jpg"
+   },
+   "sources": [
+    {
+     "name": "উত্তরবঙ্গ সংবাদ",
+     "url": "https://uttarbangasambad.com/malbazar-mp-jayanta-roy-assures-residents-railway-eviction-notice/"
+    }
+   ]
+  },
+  {
+   "slug": "rajabhatkhawa-virtual-safari",
+   "category": "পশ্চিমবঙ্গ",
+   "districts": [
+    "আলিপুরদুয়ার"
+   ],
+   "title": "প্রেক্ষাগৃহে বসেই জঙ্গল সাফারি, রাজাভাতখাওয়ায় ২০ কোটির ভাবনা",
+   "summary": "গম্বুজাকৃতি প্রেক্ষাগৃহে থ্রি-ডি পর্দায় দেখা যাবে বক্সার অরণ্য।",
+   "body": [
+    "আলিপুরদুয়ারের রাজাভাতখাওয়ায় প্রকৃতিবীক্ষণ কেন্দ্রের পাশে ভার্চুয়াল জঙ্গল সাফারি গড়ার পরিকল্পনা করছে প্রশাসন। আনুমানিক খরচ প্রায় ২০ কোটি টাকা।",
+    "চার দিক ঘেরা পর্দা, ভিআর প্রযুক্তি আর নড়াচড়া করা আসনে বসে দর্শক পাবেন জঙ্গলে ঘোরার স্বাদ। বন দফতরের যুক্তি, আসল সাফারিতে সব সময় বন্যপ্রাণীর দেখা মেলে না, টিকিটও কম।",
+    "প্রকল্পটি এখনও প্রাথমিক স্তরে। রাজ্যের সম্মতি মিললে তবেই কাজ এগোবে।"
+   ],
+   "photo": {
+    "file": "buxa-jayanti.jpg",
+    "alt": "বক্সার জয়ন্তী নদীর পাথুরে চর",
+    "caption": "জয়ন্তী নদী, বক্সা ব্যাঘ্র প্রকল্প। ফাইল ছবি",
+    "author": "Jprojit",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Jayanti_river_at_Buxa_tiger_reserve_01.jpg"
+   },
+   "sources": [
+    {
+     "name": "উত্তরবঙ্গ সংবাদ",
+     "url": "https://uttarbangasambad.com/alipurduar-rajabhatkhawa-virtual-jungle-safari-buxa-tiger-reserve-alipurduar/"
+    }
+   ]
+  },
+  {
+   "slug": "cooch-behar-double-decker",
+   "category": "পশ্চিমবঙ্গ",
+   "districts": [
+    "কোচবিহার",
+    "আলিপুরদুয়ার"
+   ],
+   "title": "কোচবিহার থেকে জয়ন্তী দোতলা বাস, অনুমোদনের অপেক্ষায় এনবিএসটিসি",
+   "summary": "সমীক্ষা শেষ। চিলাপাতা, মাদারিহাট, রাজাভাতখাওয়া ছুঁয়ে যাওয়ার কথা বাসের।",
+   "body": [
+    "পর্যটকদের জন্য কোচবিহার শহর থেকে ডুয়ার্স ঘোরানোর দোতলা বাস নামাতে চায় উত্তরবঙ্গ রাষ্ট্রীয় পরিবহণ নিগম। পথের সমীক্ষা সেরে টাকা চেয়ে পরিবহণ দফতরে চিঠিও পাঠিয়েছে তারা।",
+    "খরচ ধরা হয়েছে দেড় থেকে দু’কোটি টাকা। বাস ডিজেল, সিএনজি না বিদ্যুতে চলবে, তা এখনও ঠিক হয়নি। ছাড়পত্র এলে নতুন বছরে পরিষেবা শুরু হতে পারে।"
+   ],
+   "photo": {
+    "file": "cooch-behar-palace.jpg",
+    "alt": "কোচবিহার রাজবাড়ি ও সামনের বাগান",
+    "caption": "কোচবিহার রাজবাড়ি। ফাইল ছবি",
+    "author": "Amartyabag",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Cooch_Behar_Palace_in_Cooch_Behar.JPG"
+   },
+   "sources": [
+    {
+     "name": "উত্তরবঙ্গ সংবাদ",
+     "url": "https://uttarbangasambad.com/nbstc-double-decker-bus-nbstc-new-double-decker-bus-dooars-tourism-cooch-behar-jayanti/"
+    }
+   ]
+  },
+  {
+   "slug": "balurghat-bus-strike",
+   "category": "পশ্চিমবঙ্গ",
+   "districts": [
+    "দক্ষিণ দিনাজপুর"
+   ],
+   "title": "মালিক-শ্রমিক বিরোধে বাস ধর্মঘট দক্ষিণ দিনাজপুরে, ভোগান্তি যাত্রীদের",
+   "summary": "বৃহস্পতিবার থেকে অনির্দিষ্ট কালের ধর্মঘট ডেকেছেন বাস মালিকেরা।",
+   "body": [
+    "কোন বাস কখন ছাড়বে, সেই ‘চেন’ ব্যবস্থা নিয়ে বাস মালিক ও শ্রমিক সংগঠন বিএমএসের বিরোধে বৃহস্পতিবার থেকে বেসরকারি বাস বন্ধ হয়ে যায় জেলায়। অটো-টোটোয় বেশি ভাড়া গুনতে হয় যাত্রীদের।",
+    "মালিকদের অভিযোগ, তাঁদের সংগঠনের অফিস দখল করে নথি সরানো হয়েছে, চালু করা হচ্ছে সমান্তরাল ব্যবস্থা। শ্রমিকদের পাল্টা দাবি, কাজের নিশ্চয়তা বা নিয়মিত বেতন চাই। জেলাশাসকের হস্তক্ষেপও চেয়েছেন তাঁরা।",
+    "বালুরঘাট বাসস্ট্যান্ডে পুলিশ মোতায়েন করা হয়। ধর্মঘট মিটেছে কি না, শুক্রবার রাত পর্যন্ত নিশ্চিত হওয়া যায়নি। বেরোনোর আগে খোঁজ নিয়ে নিন।"
+   ],
+   "photo": {
+    "file": "balurghat-atreyi.jpg",
+    "alt": "আত্রেয়ী নদীর উপর সেতু, নীচে নৌকা",
+    "caption": "আত্রেয়ী সেতু, বালুরঘাট। ফাইল ছবি",
+    "author": "Iniladri2014",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:%E0%A6%86%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%AF%E0%A6%BC%E0%A7%80_%E0%A6%AC%E0%A7%8D%E0%A6%B0%E0%A7%80%E0%A6%9C_...._%E0%A6%AC%E0%A6%BE%E0%A6%B2%E0%A7%81%E0%A6%B0%E0%A6%98%E0%A6%BE%E0%A6%9F_%E0%A6%B6%E0%A6%B9%E0%A6%B0.jpg"
+   },
+   "sources": [
+    {
+     "name": "উত্তরবঙ্গ সংবাদ",
+     "url": "https://uttarbangasambad.com/dakshin-dinajpur-private-bus-strike-balurghat/"
+    },
+    {
+     "name": "বর্তমান",
+     "url": "https://bartamanpatrika.com/news/bus-owners-in-south-dinajpur-have-called-for-a-strike-today-passengers-face-potential-hardship"
+    }
+   ]
+  },
+  {
+   "slug": "kuldakanta-shield-east-bengal",
+   "category": "খেলা",
+   "districts": [
+    "উত্তর দিনাজপুর"
+   ],
+   "title": "রায়গঞ্জে কুলদাকান্ত শিল্ড জিতল ইস্টবেঙ্গলের রিজার্ভ দল",
+   "summary": "ফাইনালে ডিএফইউসি-কে ৩-০ গোলে হারাল লাল-হলুদ।",
+   "body": [
+    "বৃহস্পতিবার রায়গঞ্জে প্রতিযোগিতার ফাইনালে একতরফা জয় পেল ইস্টবেঙ্গলের রিজার্ভ দল। গোল করেন আকাশ হেমব্রম, রিকি সিংহ ও বিজয় মুর্মু।",
+    "এই নিয়ে তিন বার কুলদাকান্ত শিল্ড ঘরে তুলল তারা।"
+   ],
+   "photo": {
+    "file": "raiganj-station.jpg",
+    "alt": "রায়গঞ্জ রেল স্টেশনের সামনের চত্বর",
+    "caption": "রায়গঞ্জ স্টেশন। ফাইল ছবি, ২০২৬",
+    "author": "CSMention269",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Raiganj_station_in_2026.jpg"
+   },
+   "sources": [
+    {
+     "name": "বর্তমান",
+     "url": "https://bartamanpatrika.com/news/east-bengal-champions-of-the-kuldakanta-shield-in-commanding-fashion"
+    }
+   ]
+  },
+  {
+   "slug": "bangaon-farmer-id-paddy",
+   "category": "পশ্চিমবঙ্গ",
+   "districts": [
+    "উত্তর ২৪ পরগনা"
+   ],
+   "title": "জমির তথ্য পোর্টালে নেই, ধান বেচতে আটকাচ্ছেন কৃষক, বনগাঁয় পাইলট প্রকল্প",
+   "summary": "সরকারকে ধান বিক্রি করতে লাগছে ‘ফার্মার আইডি’।",
+   "body": [
+    "সরকারি শিবিরে ধান বেচতে কৃষক পরিচয়পত্র এখন বাধ্যতামূলক। কিন্তু অনেকের জমির নথি ভূমি দফতরের পোর্টালে না থাকায় সেই কার্ড হচ্ছে না। জট কাটাতে এমন মৌজা চিহ্নিত করে বনগাঁয় পরীক্ষামূলক কাজ শুরু হবে।",
+    "উত্তর ২৪ পরগনায় এ পর্যন্ত কেনা হয়েছে প্রায় ৩০ হাজার টন ধান। লক্ষ্যমাত্রা ২ লক্ষ ৩৭ হাজার টন। সহায়ক মূল্য কুইন্টাল প্রতি ২,৬৪১ টাকা, কেনা চলবে ৩০ জুন পর্যন্ত।",
+    "২৭ ডিসেম্বর পর্যালোচনা বৈঠক করবেন খাদ্যমন্ত্রী অশোক কীর্তনিয়া।"
+   ],
+   "photo": {
+    "file": "paddy-ripening.jpg",
+    "alt": "খেতে পাকছে ধানের শিষ",
+    "caption": "পশ্চিমবঙ্গের ধানখেত। ফাইল ছবি",
+    "author": "Apurv013",
+    "license": "CC0",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Oryza_Sativa,_Paddy_Harvest_(%E0%A6%A7%E0%A6%BE%E0%A6%A8%E0%A6%9A%E0%A6%BE%E0%A6%B7)_in_West_Bengal_2.jpg"
+   },
+   "sources": [
+    {
+     "name": "বর্তমান",
+     "url": "https://bartamanpatrika.com/news/farmer-id-required-for-paddy-sales-food-minister-takes-steps-to-resolve-bottlenecks"
+    }
+   ]
+  },
+  {
+   "slug": "jharkhali-no-tiger",
+   "category": "পশ্চিমবঙ্গ",
+   "districts": [
+    "দক্ষিণ ২৪ পরগনা"
+   ],
+   "title": "ভরা মরসুমে বাঘ নেই ঝড়খালিতে, ফাঁকা খাঁচা দেখে ফিরছেন পর্যটকেরা",
+   "summary": "বয়স ও অসুখে একে একে মারা গিয়েছে কেন্দ্রের তিনটি বাঘ।",
+   "body": [
+    "সুন্দরবনের ঝড়খালি পুনর্বাসন কেন্দ্রে এই প্রথম শীতে কোনও বাঘ নেই। না জেনে এসে হতাশ হচ্ছেন অনেকে। কুমির আর হরিণ অবশ্য দেখা যাচ্ছে।",
+    "বছরে লাখখানেকের বেশি মানুষ এখানে আসেন। নতুন বাঘ আনার সিদ্ধান্ত এখনও হয়নি।",
+    "বাসন্তীর বিধায়ক নীলিমা মিস্ত্রি জানিয়েছেন, গঙ্গাসাগর মেলার পরে বিষয়টি নিয়ে আধিকারিকদের সঙ্গে কথা বলবেন। তাঁর কথায়, এটি উদ্ধারকেন্দ্র বলে বাঘ আনার অনেক নিয়ম রয়েছে।"
+   ],
+   "photo": {
+    "file": "sundarban-boat.jpg",
+    "alt": "সুন্দরবনের নদীতে নোঙর করা নৌকা",
+    "caption": "সুন্দরবন। ফাইল ছবি",
+    "author": "Pinakpani",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Government_Boats_in_Sundarban,_West_Bengal_03.jpg"
+   },
+   "sources": [
+    {
+     "name": "বর্তমান",
+     "url": "https://bartamanpatrika.com/news/empty-cages-at-the-jharkhali-rehabilitation-centreno-tigers-to-be-seen-leaving-tourists-disappointed-during-the-peak-season"
+    }
+   ]
+  },
+  {
+   "slug": "bishnupur-mela",
+   "category": "পশ্চিমবঙ্গ",
+   "districts": [
+    "বাঁকুড়া"
+   ],
+   "title": "মন্দিরনগরীতে চলছে বিষ্ণুপুর মেলা, শেষ ২৯ ডিসেম্বর",
+   "summary": "৩৯তম বছরের থিম ‘বন্দে মাতরম্’।",
+   "body": [
+    "বাঁকুড়ার বিষ্ণুপুরে হাই স্কুল ও কে জি ইঞ্জিনিয়ারিং ইনস্টিটিউটের মাঠে ২৩ ডিসেম্বর থেকে চলছে ৩৯তম বিষ্ণুপুর মেলা। পর্যটন, সংস্কৃতি ও হস্তশিল্পকে ঘিরেই এই আয়োজন।",
+    "মেলার আগে শহরের পাঁচিলে আঁকা হয়েছে দলমাদল কামান, পোড়ামাটির হাতি-ঘোড়া আর প্রাচীন মন্দিরের ছবি। মেলা দেখতে গেলে ঘুরে নেওয়া যায় রাসমঞ্চও।"
+   ],
+   "photo": {
+    "file": "bishnupur-rasmancha.jpg",
+    "alt": "বিষ্ণুপুরের ইটের তৈরি রাসমঞ্চ",
+    "caption": "রাসমঞ্চ, বিষ্ণুপুর। ফাইল ছবি",
+    "author": "Dishani saha",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rasmancha_at_Bishnupur,_WB.jpg"
+   },
+   "sources": [
+    {
+     "name": "বিষ্ণুপুর মেলা কমিটি",
+     "url": "https://www.bishnupurmela.in/"
+    },
+    {
+     "name": "বর্তমান",
+     "url": "https://bartamanpatrika.com/news/from-terracotta-elephants-and-horses-to-the-dalamadal-cannonbishnupurs-walls-are-being-adorned-with-images"
+    }
+   ]
+  }
+ ]
 }
