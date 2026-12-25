@@ -1,0 +1,17 @@
+{
+  "name": "বঙ্গ পত্রিকা",
+  "tagline": "পশ্চিমবঙ্গ ও ভারতের দিনের খবর, সংক্ষেপে",
+  "domain": "",
+  "contact_email": "",
+  "categories": {
+    "পশ্চিমবঙ্গ": "west-bengal",
+    "কলকাতা": "kolkata",
+    "ভারত": "india",
+    "খেলা": "sports",
+    "অর্থনীতি": "economy",
+    "বিনোদন": "entertainment",
+    "শিক্ষা ও চাকরি": "education-jobs",
+    "প্রযুক্তি": "technology"
+  },
+  "base_url": "https://skjasimuddin22-droid.github.io/bongo-patrika/"
+}
