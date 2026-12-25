@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="bn"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>ভিজিটর | বঙ্গ পত্রিকা</title><link rel="stylesheet" href="assets/style.css">
+<style>
+main{max-width:560px;margin:auto;padding:24px 18px 40px}
+h1{font-size:28px}h2{font-size:22px;margin:34px 0 10px}
+.big{font-size:88px;font-weight:700;line-height:1.1;color:var(--link);margin-top:14px}
+.now{color:var(--soft)}
+dl{margin:22px 0 0;border-top:1px solid var(--line)}
+dl div,li{display:flex;justify-content:space-between;gap:16px;padding-block:11px;border-bottom:1px solid var(--line)}
+dt{color:var(--soft)}dd{margin:0;font-weight:700}
+.bars{display:grid;grid-template-columns:repeat(7,1fr);gap:8px;height:190px;align-items:end;text-align:center;font-size:15px}
+.bars div{display:flex;flex-direction:column;justify-content:end;height:100%}
+.bars i{display:block;background:var(--red);min-height:2px;border-radius:3px 3px 0 0}
+.bars b{font-weight:650}.bars span{color:var(--soft);border-top:1px solid var(--line);padding-top:4px}
+ol{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}li b{flex:none}li a{line-height:1.45}
+input,button{font:inherit;width:100%;padding:12px 14px;border-radius:8px}
+input{border:1px solid var(--soft);background:var(--bg);color:var(--ink);letter-spacing:.12em;margin:18px 0 12px}
+button{border:0;background:var(--red);color:#fff;font-weight:650;cursor:pointer}
+.plain{background:none;color:var(--link);border:1px solid var(--line);margin-top:28px}
+#msg{color:var(--link);margin-top:12px}[hidden]{display:none!important}
+</style></head><body><main>
+<form id="f" hidden><h1>ভিজিটরের হিসাব</h1><p class="now">এই অংশ শুধু মালিকের জন্য। ১২ সংখ্যার কোড এক বার দিলেই হবে।</p>
+<input id="c" inputmode="numeric" autocomplete="off" aria-label="কোড" placeholder="কোড" required><button>দেখুন</button></form>
+<section id="s" hidden><h1>আজকের ভিজিটর</h1><div class="big" id="today"></div><p class="now" id="now"></p>
+<dl id="rows"></dl><h2>গত ৭ দিন</h2><div class="bars" id="bars"></div>
+<h2>সপ্তাহের সবচেয়ে পড়া খবর</h2><ol id="top"></ol><button class="plain" id="r" type="button">আবার দেখুন</button></section>
+<p id="msg" role="status">লোড হচ্ছে…</p></main>
+<script>
+const U="https://ysviujcyxcesmcejaizi.supabase.co",K="sb_publishable_2HwyP3odn0lDaUfjMuwobg_RPb5_ZsF",N={"news/2026-12-25-chinakuri-mine-rescue": "চিনাকুড়ি খনিতে ফিরল বিদ্যুৎ, জল আর গ্যাসে এখনও থমকে উদ্ধার", "news/2026-12-25-rubel-sheikh-police-encounter": "পুলিশের গুলিতে মৃত রানিনগরের ট্রাকচালক রুবেল শেখ, ‘সাজানো’ বলছে পরিবার", "news/2026-12-25-kaliganj-school-van-crash": "কালীগঞ্জের দুর্ঘটনা: নিহতদের পরিবারকে ১২ লক্ষ, রাজ্য জুড়ে স্কুলগাড়ি পরীক্ষার নির্দেশ", "news/2026-12-25-atal-krishak-samman-nidhi": "কাটোয়ায় চালু অটল কৃষক সম্মান নিধি, টাকা পাবেন ৩৩ লক্ষের বেশি কৃষক", "news/2026-12-25-small-churches-christmas-curtailed": "হুমকির অভিযোগ, বড়দিনের অনুষ্ঠান ছাঁটল কয়েকটি জেলার ছোট গির্জা", "news/2026-12-25-north-india-fog-snow": "কুয়াশা আর তুষারপাতে উত্তর ভারতে বিপর্যস্ত উড়ান ও ট্রেন", "news/2026-12-25-india-sri-lanka-t20-series": "ঈশানের ৮২, এক ম্যাচ বাকি থাকতেই টি-২০ সিরিজ ভারতের", "news/2026-12-25-park-street-christmas-security": "বড়দিনের পার্ক স্ট্রিটে ১,৪০০ পুলিশ, নজর রাখছে ১১টি ওয়াচটাওয়ার", "news/2026-12-25-kolkata-weather-christmas": "বড়দিনে জাঁকিয়ে শীত নেই কলকাতায়, ভোরে-রাতে থাকবে শিরশিরানি", "news/2026-12-25-sealdah-special-trains": "২৯ ডিসেম্বর ব্রিগেডে গীতাপাঠ, শিয়ালদহ রুটে চার জোড়া বিশেষ ট্রেন", "news/2026-12-25-murshidabad-health-recruitment": "মুর্শিদাবাদে স্বাস্থ্য দফতরে ১৮৪ পদে নিয়োগ, আবেদন শুরু", "news/2026-12-25-murshidabad-exam-prep-portal": "জয়েন্ট-নিটের প্রস্তুতি বিনা খরচে, মুর্শিদাবাদের স্কুলে স্কুলে নির্দেশ", "news/2026-12-25-murshidabad-tanga-online": "মুর্শিদাবাদে টাঙ্গা এবার অনলাইনে, বড়দিনে বন্ধ হাজারদুয়ারি", "news/2026-12-25-kandi-paddy-sale-worry": "কুলোয় ঝাড়াইয়ে কতটা বাদ, সেই চিন্তায় কান্দির ধানচাষিরা", "news/2026-12-25-kandi-panchayat-assembly-hall": "বিধানসভার ধাঁচে পঞ্চায়েতের সভাকক্ষ, ছ’দশক পরেও দেখতে আসেন মানুষ", "news/2026-12-25-murshidabad-nawabi-mango": "নবাবি আমলে ২০০ জাতের আম, এখন টিকে ৪০-৫০", "news/2026-12-25-four-new-medical-colleges": "রাজ্যে আরও চার মেডিক্যাল কলেজ, সায় মন্ত্রিসভার", "news/2026-12-25-poush-mela-special-train": "পৌষমেলার ভিড় সামলাতে হাওড়া-বোলপুর বিশেষ ট্রেন, চলবে রবিবার পর্যন্ত", "news/2026-12-25-digha-christmas-crowd": "বড়দিনে দিঘায় প্রায় ৫০ হাজার পর্যটক, আকাশ থেকে নজর ড্রোনের", "news/2026-12-25-gazole-highway-accident": "ডুয়ার্স যাওয়ার পথে গাজোলে গাড়ি দুর্ঘটনা, মৃত্যু দুই যুবকের", "news/2026-12-25-siliguri-orange-festival": "শনিবার থেকে শিলিগুড়িতে কমলালেবু উৎসব, মিলবে চারাগাছও", "news/2026-12-25-malbazar-railway-notice": "রেলের নোটিশে উদ্বেগ মালবাজারে, কথা বলার আশ্বাস সাংসদের", "news/2026-12-25-rajabhatkhawa-virtual-safari": "প্রেক্ষাগৃহে বসেই জঙ্গল সাফারি, রাজাভাতখাওয়ায় ২০ কোটির ভাবনা", "news/2026-12-25-cooch-behar-double-decker": "কোচবিহার থেকে জয়ন্তী দোতলা বাস, অনুমোদনের অপেক্ষায় এনবিএসটিসি", "news/2026-12-25-balurghat-bus-strike": "মালিক-শ্রমিক বিরোধে বাস ধর্মঘট দক্ষিণ দিনাজপুরে, ভোগান্তি যাত্রীদের", "news/2026-12-25-kuldakanta-shield-east-bengal": "রায়গঞ্জে কুলদাকান্ত শিল্ড জিতল ইস্টবেঙ্গলের রিজার্ভ দল", "news/2026-12-25-bangaon-farmer-id-paddy": "জমির তথ্য পোর্টালে নেই, ধান বেচতে আটকাচ্ছেন কৃষক, বনগাঁয় পাইলট প্রকল্প", "news/2026-12-25-jharkhali-no-tiger": "ভরা মরসুমে বাঘ নেই ঝড়খালিতে, ফাঁকা খাঁচা দেখে ফিরছেন পর্যটকেরা", "news/2026-12-25-bishnupur-mela": "মন্দিরনগরীতে চলছে বিষ্ণুপুর মেলা, শেষ ২৯ ডিসেম্বর"},$=i=>document.getElementById(i);
+const bn=n=>Number(n).toLocaleString("bn-IN");
+let code=null;try{code=localStorage.getItem("bp_code")}catch(e){}
+const el=(t,x)=>{const n=document.createElement(t);n.textContent=x;return n};
+function ask(m){$("f").hidden=false;$("s").hidden=true;$("msg").textContent=m||""}
+async function load(c,fresh){
+  $("msg").textContent="লোড হচ্ছে…";
+  let d;
+  try{
+    const r=await fetch(U+"/rest/v1/rpc/bp_stats",{method:"POST",headers:{apikey:K,"Content-Type":"application/json"},body:JSON.stringify({code:c})});
+    if(!r.ok)throw 0;d=await r.json();
+  }catch(e){$("msg").textContent="হিসাব আনা গেল না। ইন্টারনেট দেখে একটু পরে আবার চেষ্টা করুন।";if(fresh)$("f").hidden=false;else $("s").hidden=false;return}
+  if(!d){try{localStorage.removeItem("bp_code")}catch(e){}code=null;return ask("কোড মেলেনি। আবার লিখুন।")}
+  code=c;try{localStorage.setItem("bp_code",c)}catch(e){}
+  $("f").hidden=true;$("s").hidden=false;$("msg").textContent="";
+  $("today").textContent=bn(d.today);$("now").textContent=`এই মুহূর্তে সাইটে ${bn(d.now)} জন`;
+  $("rows").replaceChildren(...[["আজ পাতা দেখা হয়েছে",d.today_views],["আজ অ্যাপ থেকে",d.today_app],["গতকাল",d.yesterday],["গত ৭ দিনে",d.week],["গত ৩০ দিনে",d.month],["শুরু থেকে মোট ভিজিটর",d.total],["শুরু থেকে মোট পাতা দেখা",d.total_views]]
+    .map(([a,b])=>{const v=document.createElement("div");v.append(el("dt",a),el("dd",bn(b)));return v}));
+  const m=Math.max(1,...d.days.map(x=>x.n));
+  $("bars").replaceChildren(...d.days.map(x=>{const v=document.createElement("div"),i=document.createElement("i");i.style.height=x.n/m*120+"px";
+    v.append(el("b",bn(x.n)),i,el("span",new Date(x.d+"T12:00").toLocaleDateString("bn-IN",{weekday:"short"})));return v}));
+  $("top").replaceChildren(...(d.top.length?d.top.map(x=>{const l=document.createElement("li"),a=el("a",N[x.page]||x.page);a.href=x.page+".html";l.append(a,el("b",bn(x.n)));return l}):[el("li","এখনও কেউ খবর খোলেননি।")]));
+}
+$("f").onsubmit=e=>{e.preventDefault();load($("c").value.replace(/[০-৯]/g,x=>"০১২৩৪৫৬৭৮৯".indexOf(x)).replace(/\D/g,""),true)};
+$("r").onclick=()=>load(code);
+setInterval(()=>{if(code&&!document.hidden)load(code)},60000);
+code?load(code):ask();
+</script></body></html>

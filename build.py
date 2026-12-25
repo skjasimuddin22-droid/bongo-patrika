@@ -80,6 +80,9 @@ def district_links(up=""):
 
 
 def page(path, title, desc, body, up="", image="", current=""):
+    st = SITE.get("stats")
+    count = (f'<script src="{up}assets/visit.js" data-url="{e(st["url"])}" data-key="{e(st["key"])}" data-page="{path[:-5]}" defer></script>'
+             if st and not PREVIEW else "")
     links = "" if PREVIEW else "".join(
         f'<a href="{up}{slug}.html"{" aria-current=page" if slug == current else ""}>{e(name)}</a>'
         for name, slug in [("জেলা", "districts"), *CATS.items()] if slug in USED or slug == "districts")
@@ -97,7 +100,8 @@ def page(path, title, desc, body, up="", image="", current=""):
 <header><div class="top"><div class="wrap"><a class="name" href="{'#' if PREVIEW else up+'index.html'}"><img src="{up}assets/logo.svg" alt="{e(SITE['name'])}"></a><p>{e(SITE['tagline'])}</p></div></div></header>
 {nav}<main>{body}</main>
 <footer><div class="wrap"><p>এই সাইটের খবর এআই-এর সাহায্যে প্রকাশিত সংবাদ থেকে সংক্ষেপে লেখা হয় এবং স্বয়ংক্রিয় ভাবে প্রকাশিত হয়। প্রতিটি খবরের নীচে মূল সূত্রের লিংক আছে।{contact}</p>
-<p>ছবি: উইকিমিডিয়া কমন্স, ছবির নীচে দেওয়া লাইসেন্স অনুযায়ী। আকার ছাঁটা হয়েছে। হেডারে হাওড়া ব্রিজ: <a href="https://commons.wikimedia.org/wiki/File:Howrah_bridge_or_Rabindra_Setu_05.jpg">Pinakpani</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, রং উজ্জ্বল করা।</p></div></footer></body></html>
+<p>ছবি: উইকিমিডিয়া কমন্স, ছবির নীচে দেওয়া লাইসেন্স অনুযায়ী। আকার ছাঁটা হয়েছে। হেডারে হাওড়া ব্রিজ: <a href="https://commons.wikimedia.org/wiki/File:Howrah_bridge_or_Rabindra_Setu_05.jpg">Pinakpani</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>, রং উজ্জ্বল করা।</p>
+<p>কত জন সাইট দেখছেন তা গুনতে আপনার ব্রাউজারে একটি এলোমেলো নম্বর রাখা হয়। নাম, ফোন নম্বর বা ঠিকানা নেওয়া হয় না।</p></div></footer>{count}</body></html>
 """, "utf-8")
 
 
@@ -174,6 +178,11 @@ page("districts.html", f"জেলার খবর | {SITE['name']}", "পশ্
 for s in ALL:
     page(f'news/{s["id"]}.html', f'{s["title"]} | {SITE["name"]}', s["summary"], article(s, "../"), "../",
          s["photo"]["file"], CATS[s["category"]])
+
+if SITE.get("stats"):  # মালিকের জন্য ভিজিটরের হিসাব, অ্যাপের দ্বিতীয় ট্যাব
+    names = json.dumps({f'news/{s["id"]}': s["title"] for s in ALL}, ensure_ascii=False).replace("<", "\\u003c")
+    (OUT / "visitors.html").write_text((ROOT / "visitors.html").read_text("utf-8")
+        .replace("{{URL}}", SITE["stats"]["url"]).replace("{{KEY}}", SITE["stats"]["key"]).replace("{{NAMES}}", names), "utf-8")
 
 (OUT / ".nojekyll").touch()
 if BASE:

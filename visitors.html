@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="bn"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>ভিজিটর | বঙ্গ পত্রিকা</title><link rel="stylesheet" href="assets/style.css">
+<style>
+main{max-width:560px;margin:auto;padding:24px 18px 40px}
+h1{font-size:28px}h2{font-size:22px;margin:34px 0 10px}
+.big{font-size:88px;font-weight:700;line-height:1.1;color:var(--link);margin-top:14px}
+.now{color:var(--soft)}
+dl{margin:22px 0 0;border-top:1px solid var(--line)}
+dl div,li{display:flex;justify-content:space-between;gap:16px;padding-block:11px;border-bottom:1px solid var(--line)}
+dt{color:var(--soft)}dd{margin:0;font-weight:700}
+.bars{display:grid;grid-template-columns:repeat(7,1fr);gap:8px;height:190px;align-items:end;text-align:center;font-size:15px}
+.bars div{display:flex;flex-direction:column;justify-content:end;height:100%}
+.bars i{display:block;background:var(--red);min-height:2px;border-radius:3px 3px 0 0}
+.bars b{font-weight:650}.bars span{color:var(--soft);border-top:1px solid var(--line);padding-top:4px}
+ol{list-style:none;margin:0;padding:0;border-top:1px solid var(--line)}li b{flex:none}li a{line-height:1.45}
+input,button{font:inherit;width:100%;padding:12px 14px;border-radius:8px}
+input{border:1px solid var(--soft);background:var(--bg);color:var(--ink);letter-spacing:.12em;margin:18px 0 12px}
+button{border:0;background:var(--red);color:#fff;font-weight:650;cursor:pointer}
+.plain{background:none;color:var(--link);border:1px solid var(--line);margin-top:28px}
+#msg{color:var(--link);margin-top:12px}[hidden]{display:none!important}
+</style></head><body><main>
+<form id="f" hidden><h1>ভিজিটরের হিসাব</h1><p class="now">এই অংশ শুধু মালিকের জন্য। ১২ সংখ্যার কোড এক বার দিলেই হবে।</p>
+<input id="c" inputmode="numeric" autocomplete="off" aria-label="কোড" placeholder="কোড" required><button>দেখুন</button></form>
+<section id="s" hidden><h1>আজকের ভিজিটর</h1><div class="big" id="today"></div><p class="now" id="now"></p>
+<dl id="rows"></dl><h2>গত ৭ দিন</h2><div class="bars" id="bars"></div>
+<h2>সপ্তাহের সবচেয়ে পড়া খবর</h2><ol id="top"></ol><button class="plain" id="r" type="button">আবার দেখুন</button></section>
+<p id="msg" role="status">লোড হচ্ছে…</p></main>
+<script>
+const U="{{URL}}",K="{{KEY}}",N={{NAMES}},$=i=>document.getElementById(i);
+const bn=n=>Number(n).toLocaleString("bn-IN");
+let code=null;try{code=localStorage.getItem("bp_code")}catch(e){}
+const el=(t,x)=>{const n=document.createElement(t);n.textContent=x;return n};
+function ask(m){$("f").hidden=false;$("s").hidden=true;$("msg").textContent=m||""}
+async function load(c,fresh){
+  $("msg").textContent="লোড হচ্ছে…";
+  let d;
+  try{
+    const r=await fetch(U+"/rest/v1/rpc/bp_stats",{method:"POST",headers:{apikey:K,"Content-Type":"application/json"},body:JSON.stringify({code:c})});
+    if(!r.ok)throw 0;d=await r.json();
+  }catch(e){$("msg").textContent="হিসাব আনা গেল না। ইন্টারনেট দেখে একটু পরে আবার চেষ্টা করুন।";if(fresh)$("f").hidden=false;else $("s").hidden=false;return}
+  if(!d){try{localStorage.removeItem("bp_code")}catch(e){}code=null;return ask("কোড মেলেনি। আবার লিখুন।")}
+  code=c;try{localStorage.setItem("bp_code",c)}catch(e){}
+  $("f").hidden=true;$("s").hidden=false;$("msg").textContent="";
+  $("today").textContent=bn(d.today);$("now").textContent=`এই মুহূর্তে সাইটে ${bn(d.now)} জন`;
+  $("rows").replaceChildren(...[["আজ পাতা দেখা হয়েছে",d.today_views],["আজ অ্যাপ থেকে",d.today_app],["গতকাল",d.yesterday],["গত ৭ দিনে",d.week],["গত ৩০ দিনে",d.month],["শুরু থেকে মোট ভিজিটর",d.total],["শুরু থেকে মোট পাতা দেখা",d.total_views]]
+    .map(([a,b])=>{const v=document.createElement("div");v.append(el("dt",a),el("dd",bn(b)));return v}));
+  const m=Math.max(1,...d.days.map(x=>x.n));
+  $("bars").replaceChildren(...d.days.map(x=>{const v=document.createElement("div"),i=document.createElement("i");i.style.height=x.n/m*120+"px";
+    v.append(el("b",bn(x.n)),i,el("span",new Date(x.d+"T12:00").toLocaleDateString("bn-IN",{weekday:"short"})));return v}));
+  $("top").replaceChildren(...(d.top.length?d.top.map(x=>{const l=document.createElement("li"),a=el("a",N[x.page]||x.page);a.href=x.page+".html";l.append(a,el("b",bn(x.n)));return l}):[el("li","এখনও কেউ খবর খোলেননি।")]));
+}
+$("f").onsubmit=e=>{e.preventDefault();load($("c").value.replace(/[০-৯]/g,x=>"০১২৩৪৫৬৭৮৯".indexOf(x)).replace(/\D/g,""),true)};
+$("r").onclick=()=>load(code);
+setInterval(()=>{if(code&&!document.hidden)load(code)},60000);
+code?load(code):ask();
+</script></body></html>
